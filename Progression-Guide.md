@@ -20,5 +20,5 @@
 
 11. Run **multiple Solar Heaters** in parallel, all feeding one Heat Battery, for reliable **superheated** boiler output
 12. Switch to **[[Salt|salt]]** as heater input — each block yields 10× more Molten Salt per operation (1000 mB vs 100 mB)
-13. Use **[[Andesite Solar Panel|Andesite Solar Panels]]** to supplement your kinetic network with free rotational power
-14. Chain **[[Kinetic Battery|Kinetic Batteries]]** to buffer rotational energy through the night and during rain
+13. Use **[[Andesite Solar Panel|Andesite Solar Panel]]** to supplement your kinetic network with free rotational power
+14. Chain **[[Kinetic Battery|Kinetic Battery]]** to buffer rotational energy through the night and during rain
