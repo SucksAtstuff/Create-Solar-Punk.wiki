@@ -1,6 +1,6 @@
 # Heat Battery
 
-The Heat Battery converts [[Salt|Molten Salt]] into stored thermal energy and releases it to adjacent Create boilers.
+The Heat Battery converts [[Salt|Salt]] into stored thermal energy and releases it to adjacent Create boilers.
 
 ## Charging
 
