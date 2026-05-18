@@ -4,7 +4,7 @@ The Kinetic Battery stores **rotational energy (Stress Units)** from a Create ki
 
 ## Usage
 
-Place the Kinetic Battery in-line with a shaft. It can be oriented on any axis — the shaft passes through both ends along that axis.
+Place the Kinetic Battery in-line with a shaft. It can be oriented on any axis: the shaft passes through both ends along that axis.
 
 - When the network produces **more** stress than it consumes, the battery charges
 - When demand **exceeds** supply, the battery discharges to compensate

@@ -17,7 +17,7 @@ Salt deposits spawn underground in desert, badlands, and savanna biomes between 
 
 **Solar Heater Evaporation**
 
-Pipe water into a [[Solar Heater]] — it evaporates 250 mB of water every 200 ticks (10 seconds) of sunlight, producing 1 salt crystal into the output slot.
+Pipe water into a [[Solar Heater]]: it evaporates 250 mB of water every 200 ticks (10 seconds) of sunlight, producing 1 salt crystal into the output slot.
 
 ## Uses
 

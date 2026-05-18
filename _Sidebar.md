@@ -1,4 +1,4 @@
-**Create: Solar Powered**
+**Create: Solarpunk**
 
 - [[Home]]
 - [[Salt]]
@@ -7,4 +7,8 @@
 - [[Andesite Solar Panel]]
 - [[Brass Solar Panel]]
 - [[Kinetic Battery]]
+- [[Biomass Gasifier]]
+- [[Fermentation Vat]]
+- [[Biofuel Engine]]
+- [[Geyser Cap]]
 - [[Progression Guide]]

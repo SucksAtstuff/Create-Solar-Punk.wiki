@@ -1,6 +1,6 @@
-# Create: Solar Powered
+# Create: Solarpunk
 
-A NeoForge mod for Minecraft 1.21.1 that adds solar energy generation and thermal storage to the Create ecosystem.
+A NeoForge mod for Minecraft 1.21.1 that adds solar energy generation, thermal storage, and biofuel production to the Create ecosystem.
 
 ## Requirements
 
@@ -10,12 +10,23 @@ A NeoForge mod for Minecraft 1.21.1 that adds solar energy generation and therma
 
 ## Overview
 
-Create: Solar Powered lets you harness sunlight to power your Create factory. The core loop is:
+Create: Solarpunk lets you harness sunlight, geothermal energy, and organic matter to power your Create factory. The main energy chains are:
 
+**Solar Heat Chain:**
 1. Find or produce **Salt** in arid biomes
-2. Melt it in a **Solar Heater** into **Molten Salt**
+2. Melt it in a **Solar Heater** into Molten Salt
 3. Pipe Molten Salt into a **Heat Battery** to heat a Create boiler
 4. Use **Solar Panels** to generate rotational force or Forge Energy directly from sunlight
+
+**Biofuel Chain:**
+1. Craft **Biomass** from organic matter
+2. Burn it in a **Biomass Gasifier** for immediate SU, or ferment it...
+3. Feed biomass and water into a **Fermentation Vat** to produce liquid Biofuel
+4. Burn the Biofuel in a **Biofuel Engine** for sustained SU output
+
+**Passive Geothermal:**
+- Find a **Geyser Vent** in desert, badlands, or savanna biomes
+- Place a **Geyser Cap** on top for free, always-on rotational power
 
 ## Pages
 
@@ -25,4 +36,8 @@ Create: Solar Powered lets you harness sunlight to power your Create factory. Th
 - [[Andesite Solar Panel]]
 - [[Brass Solar Panel]]
 - [[Kinetic Battery]]
+- [[Biomass Gasifier]]
+- [[Fermentation Vat]]
+- [[Biofuel Engine]]
+- [[Geyser Cap]]
 - [[Progression Guide]]

@@ -23,3 +23,7 @@ The Brass Solar Panel generates **Forge Energy (FE)** from sunlight and automati
 ## Goggle Readout
 
 Wearing Create engineer's goggles while looking at the panel shows the current generation rate and total stored energy.
+
+## Sound
+
+The panel plays a soft electrical hum while generating power.

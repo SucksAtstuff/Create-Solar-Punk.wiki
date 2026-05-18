@@ -24,7 +24,7 @@ The top texture and emitted light level change with stored heat:
 | Heated | 1 – 9,999 | Heated | 4 |
 | Superheated | 10,000+ | Superheated | 8 |
 
-Place the Heat Battery directly adjacent to a Create boiler — it registers automatically as a heat source.
+Place the Heat Battery directly adjacent to a Create boiler: it registers automatically as a heat source.
 
 ## Reaching Superheated
 

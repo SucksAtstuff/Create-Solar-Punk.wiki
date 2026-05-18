@@ -9,7 +9,7 @@ The Solar Heater concentrates sunlight onto a mirrored surface to melt items int
 - No thunder
 - Rain halves processing speed (skips every other tick)
 
-> **Note:** Pipes must connect to the sides or bottom — the top face is intentionally blocked so pipes don't occlude the sky check.
+> **Note:** Pipes must connect to the sides or bottom. The top face is intentionally blocked so pipes don't occlude the sky check.
 
 ## Placement
 
@@ -32,7 +32,7 @@ Pipe water into any non-top face. The heater evaporates 250 mB of water every 20
 
 | Face | Fill | Drain |
 |------|------|-------|
-| Top | — | — |
+| Top | (none) | (none) |
 | Sides / Bottom | Water | Molten Salt |
 
 ## Goggle Readout
