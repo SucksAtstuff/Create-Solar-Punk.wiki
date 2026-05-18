@@ -20,10 +20,6 @@ The Brass Solar Panel generates **Forge Energy (FE)** from sunlight and automati
 - Max export per face: **80 FE/t**
 - Exports automatically to any touching FE storage or machine
 
-## Goggle Readout
-
-Wearing Create engineer's goggles while looking at the panel shows the current generation rate and total stored energy.
-
 ## Sound
 
 The panel plays a soft electrical hum while generating power.

@@ -11,10 +11,6 @@ The Solar Heater concentrates sunlight onto a mirrored surface to melt items int
 
 > **Note:** Pipes must connect to the sides or bottom. The top face is intentionally blocked so pipes don't occlude the sky check.
 
-## Placement
-
-The Solar Heater is directional and faces the player when placed. Use a Create wrench on the **top face** to rotate it. Shift-wrench to pick it up instantly.
-
 ## Item Melting
 
 Right-click a salt item or salt block into the input slot. The heater melts it over **200 ticks (10 seconds)** of direct sunlight. Output fluid collects in the internal tank (8000 mB capacity) and can be piped out from any non-top face.
@@ -34,11 +30,3 @@ Pipe water into any non-top face. The heater evaporates 250 mB of water every 20
 |------|------|-------|
 | Top | (none) | (none) |
 | Sides / Bottom | Water | Molten Salt |
-
-## Goggle Readout
-
-Wearing Create engineer's goggles while looking at the heater shows:
-- Item being melted and progress
-- Water tank level and evaporation progress
-- Output fluid type and amount
-- Salt crystals in the output slot

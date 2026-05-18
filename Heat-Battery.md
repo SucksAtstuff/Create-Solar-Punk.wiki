@@ -35,7 +35,3 @@ Place the Heat Battery directly adjacent to a Create boiler: it registers automa
 | Multiple heaters in parallel | scales | Faster |
 
 Because heat decays at only 1/tick, even a slow input of molten salt will accumulate heat over time as long as the tank is not empty.
-
-## Wrench
-
-Shift-wrench to pick up the Heat Battery instantly.
