@@ -11,5 +11,5 @@ Place Biomass (or any item in the `c:bio_fuels` tag) into the input slot. It bur
 | Stat | Value |
 |------|-------|
 | Speed | 8 RPM |
-| Stress capacity | 256 SU |
+| Stress capacity | 2,048 SU |
 | Burn time per item | 300 ticks (15 seconds) |
