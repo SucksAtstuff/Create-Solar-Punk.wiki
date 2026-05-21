@@ -3,6 +3,8 @@
 - [[Home]]
 - [[Salt]]
 - [[Solar Heater]]
+- [[Solar Power Tower]]
+- [[Solar Mirror]]
 - [[Heat Battery]]
 - [[Andesite Solar Panel]]
 - [[Brass Solar Panel]]

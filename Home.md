@@ -15,8 +15,9 @@ Create: Solarpunk lets you harness sunlight, geothermal energy, and organic matt
 **Solar Heat Chain:**
 1. Find or produce **Salt** in arid biomes
 2. Melt it in a **Solar Heater** into Molten Salt
-3. Pipe Molten Salt into a **Heat Battery** to heat a Create boiler
-4. Use **Solar Panels** to generate rotational force or Forge Energy directly from sunlight
+3. Scale up with a **Solar Power Tower** and **Solar Mirrors** for high-volume production
+4. Pipe Molten Salt into a **Heat Battery** to heat a Create boiler
+5. Use **Solar Panels** to generate rotational force or Forge Energy directly from sunlight
 
 **Biofuel Chain:**
 1. Craft **Biomass** from organic matter
@@ -32,6 +33,8 @@ Create: Solarpunk lets you harness sunlight, geothermal energy, and organic matt
 
 - [[Salt]]
 - [[Solar Heater]]
+- [[Solar Power Tower]]
+- [[Solar Mirror]]
 - [[Heat Battery]]
 - [[Andesite Solar Panel]]
 - [[Brass Solar Panel]]
