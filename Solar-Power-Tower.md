@@ -24,9 +24,9 @@ Place Solar Power Tower blocks in a square footprint (1×1, 2×2, or 3×3) and s
 
 ## Solar Mirrors
 
-[[Solar Mirror|Solar Mirrors]] must be placed **directly touching** one of the four side faces of the tower — no stacking mirrors outward away from the tower. Each adjacent mirror slot on the tower wall can hold one mirror.
+[[Solar Mirror|Solar Mirrors]] must be placed **directly touching** one of the four side faces of the tower - no stacking mirrors outward away from the tower. Each adjacent mirror slot on the tower wall can hold one mirror.
 
-The tower counts mirrors every 2 seconds. Only mirrors with a clear line of sight to the sky are not required — any mirror touching the wall counts.
+The tower counts mirrors every 2 seconds. Only mirrors with a clear line of sight to the sky are not required - any mirror touching the wall counts.
 
 ### Efficiency Curve
 
@@ -60,7 +60,7 @@ At full size and 100% mirror efficiency:
 | 2×2       | 10     | 4 mB/tick | 16 mB/tick |
 | 1×1       | 5      | 1 mB/tick | 1 mB/tick  |
 
-Water consumption scales with **width²** — a 3×3 tower uses 9 mB of water per mB of salt produced. Plan your water infrastructure accordingly.
+Water consumption scales with **width²** - a 3×3 tower uses 9 mB of water per mB of salt produced. Plan your water infrastructure accordingly.
 
 ## Fluid I/O
 

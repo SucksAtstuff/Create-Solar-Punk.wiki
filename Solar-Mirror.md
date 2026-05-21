@@ -1,6 +1,6 @@
 # Solar Mirror
 
-The Solar Mirror (also called a heliostat) is a passive reflector block that directs sunlight toward a [[Solar Power Tower]]. Mirrors have no inventory or logic of their own — the tower counts them and adjusts its output accordingly.
+The Solar Mirror (also called a heliostat) is a passive reflector block that directs sunlight toward a [[Solar Power Tower]]. Mirrors have no inventory or logic of their own - the tower counts them and adjusts its output accordingly.
 
 ## Placement
 
@@ -29,5 +29,5 @@ Sneak + right-click breaks the mirror and drops it as an item.
 ## Notes
 
 - The mirror glass is translucent.
-- Mirrors do not need a direct line of sight to the sky — the tower's own sunlight check covers that.
+- Mirrors do not need a direct line of sight to the sky - the tower's own sunlight check covers that.
 - Mirrors are purely passive; they have no block entity and do not tick.
