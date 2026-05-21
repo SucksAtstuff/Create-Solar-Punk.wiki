@@ -20,11 +20,11 @@ Place Solar Power Tower blocks in a square footprint (1×1, 2×2, or 3×3) and s
 - Daytime (before 12,000 ticks)
 - No rain or thunderstorm
 - Water supply piped into any face
-- [[Solar Mirror|Solar Mirrors]] placed against the tower's side faces
+- [[Solar Mirror|Solar Mirror]] placed against the tower's side faces
 
 ## Solar Mirrors
 
-[[Solar Mirror|Solar Mirrors]] must be placed **directly touching** one of the four side faces of the tower - no stacking mirrors outward away from the tower. Each adjacent mirror slot on the tower wall can hold one mirror.
+[[Solar Mirror|Solar Mirror]] must be placed **directly touching** one of the four side faces of the tower - no stacking mirrors outward away from the tower. Each adjacent mirror slot on the tower wall can hold one mirror.
 
 The tower counts mirrors every 2 seconds. Only mirrors with a clear line of sight to the sky are not required - any mirror touching the wall counts.
 
