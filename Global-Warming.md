@@ -30,7 +30,7 @@ These blocks are always tracked, with a per-block pollution rate configurable in
 
 All 16 dye-colour variants of the **Portable Engine** are tracked when Create Aeronautics is installed. Their rate is controlled by a single config entry (`aeronautics_portable_engine_pollution_per_second`, default **15**) that applies to all colours.
 
-Note: engines mounted on an airborne physics contraption are in a separate sub-level and will not contribute to pollution while in flight - only when assembled on the ground.
+Note: engines mounted on an airborne physics contraption are in a separate sub-level and will not contribute to pollution while in flight - only when assembled on the ground. (Will likely be changed in future versions.)
 
 ### Auto-Detection
 
