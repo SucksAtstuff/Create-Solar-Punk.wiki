@@ -38,7 +38,7 @@ The **[[Solar Power Tower]]** is the endgame molten salt generator. It produces 
 1. Build a **3×3 footprint** of Solar Power Tower blocks stacked at least 3–4 blocks high (use the item while looking at an existing tower's side to auto-fill a column)
 2. Ensure the **top block has clear sky access**
 3. Pipe water into any face of the tower
-4. Place **[[Solar Mirror|Solar Mirrors]]** directly against the tower's side faces - the more the better, up to the optimal count
+4. Place **[[Solar Mirror]]** directly against the tower's side faces - the more the better, up to the optimal count
 5. The tower converts water into Molten Salt during daytime only; rain and thunderstorms pause production
 
 **Mirror sweet spot:** optimal mirrors = 2 × width × height (e.g. 120 mirrors for a 3×3×20 tower). Going beyond twice the optimal count reduces efficiency to zero.
