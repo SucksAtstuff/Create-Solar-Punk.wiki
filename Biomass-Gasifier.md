@@ -6,14 +6,18 @@ The Biomass Gasifier burns biomass to generate rotational force (SU).
 
 Place **Biomass** or **Biomass Pellets** into the input slot. The gasifier burns automatically and consumes the next item when the current one runs out. The slot holds up to 64 items.
 
-Each burn cycle produces **Biochar** in the output slot. The gasifier pauses if the output slot is full, so keep it drained with a funnel or chute.
+Each burn cycle produces **[[Biochar]]** in the output slot. The gasifier pauses if the output slot is full, so keep it drained with a funnel or chute.
 
 ## Output
 
 | Stat | Value |
 |------|-------|
 | Speed | 8 RPM |
-| Stress capacity | 2,048 SU |
+| Stress capacity | 256 SU |
+
+## Rotation Direction
+
+Scroll on the side of the block, away from the shaft faces, to toggle the output between clockwise and counter-clockwise - the same control scheme as the [[Andesite Solar Panel]].
 
 ## Fuel
 

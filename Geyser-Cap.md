@@ -11,6 +11,10 @@ Find a **Geyser Vent** (spawns naturally in desert, badlands, and savanna biomes
 | Stat | Value |
 |------|-------|
 | Speed | 32 RPM |
-| Stress capacity | 16,384 SU |
+| Stress capacity | 512 SU |
 
 Runs day and night, regardless of weather.
+
+## Rotation Direction
+
+Scroll on the side of the block, away from the shaft faces, to toggle the output between clockwise and counter-clockwise - the same control scheme as the [[Andesite Solar Panel]].

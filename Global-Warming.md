@@ -25,12 +25,20 @@ These blocks are always tracked, with a per-block pollution rate configurable in
 | Steam Engine *(Create)* | 20 |
 | Biomass Gasifier | 5 |
 | Biofuel Engine | 10 |
+| [[Firebox Boiler]] | 6 |
+| Diesel Engine *(Create: Diesel Generators)* | 15 |
+| Large Diesel Engine *(Create: Diesel Generators)* | 30 |
+| Huge Diesel Engine *(Create: Diesel Generators)* | 50 |
+
+Diesel engine entries only take effect if Create: Diesel Generators is installed; they have no effect otherwise.
 
 ### Create Aeronautics
 
-All 16 dye-colour variants of the **Portable Engine** are tracked when Create Aeronautics is installed. Their rate is controlled by a single config entry (`aeronautics_portable_engine_pollution_per_second`, default **15**) that applies to all colours.
+All 16 dye-colour variants of the **Portable Engine** are tracked when Create Aeronautics is installed. Their rate is controlled by a single config entry (`aeronautics_portable_engine_pollution_per_second`, default **15**) that applies to all colours. Engines on an airship correctly accumulate pollution in the real-world chunk beneath the airship, even though they run in a simulated sublevel.
 
-Note: engines mounted on an airborne physics contraption are in a separate sub-level and will not contribute to pollution while in flight - only when assembled on the ground. (Will likely be changed in future versions.)
+### Blacklist
+
+Block IDs in `pollution_blacklist` never count as pollution sources, even if they're in the explicit list above or matched by an auto-detect keyword. By default this excludes **Create: New Age's Generator Coil** (`create_new_age:generator_coil`), which would otherwise be caught by the `generator` auto-detect keyword despite not actually burning anything.
 
 ### Auto-Detection
 
@@ -84,6 +92,7 @@ All settings are under `[global_warming]` in `solarpunk-common.toml`.
 | `aeronautics_portable_engine_pollution_per_second` | `15` | Rate for all Aeronautics portable engines |
 | `auto_detect_keywords` | *(see above)* | Keywords matched against block registry paths |
 | `auto_detect_pollution_per_second` | `3` | Rate for auto-detected blocks |
+| `pollution_blacklist` | `create_new_age:generator_coil` | Block IDs that never count as pollution sources |
 | `pollution_radius_blocks` | `64` | Spread radius from each source |
 | `pollution_decay_rate_per_second` | `1` | Passive decay per chunk per second |
 | `leaf_absorption_per_interval` | `1` | Pollution absorbed per leaf block per decay interval |

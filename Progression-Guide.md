@@ -25,7 +25,9 @@ The biofuel chain is an alternative energy path that doesn't depend on sunlight.
 3. For sustained output, feed biomass and water into a **[[Fermentation Vat]]**: it produces Biofuel per batch
 4. Pipe the Biofuel into a **[[Biofuel Engine]]** to keep machines running through the night and during rain
 
-Stack the Fermentation Vat vertically to build up a larger biofuel reserve before running the engine.
+Build the Fermentation Vat at least a 2×2 footprint and 4 blocks tall - anything smaller won't ferment. Widen it further to process more per batch; stack it taller to hold a bigger reserve.
+
+Every fuel item burned in the Gasifier also drops **[[Biochar]]** in its output slot. Mix Biochar with water in a Create basin to make **Fertilizer**, then pipe it into a **[[Kinetic Sprinkler]]** for forced instant crop growth - a good side loop once your farms need to keep up with a growing biomass demand.
 
 ## Geothermal Power
 
@@ -35,7 +37,7 @@ Find a **Geyser Vent** spawning naturally in desert, badlands, or savanna biomes
 
 The **[[Solar Power Tower]]** is the endgame molten salt generator. It produces far more output than multiple Solar Heaters and scales with how well you build around it.
 
-1. Build a **3×3 footprint** of Solar Power Tower blocks stacked at least 3–4 blocks high (use the item while looking at an existing tower's side to auto-fill a column)
+1. Build a **3×3 footprint** of Solar Power Tower blocks stacked at least 3 blocks high (use the item while looking at an existing tower's side to auto-fill a column)
 2. Ensure the **top block has clear sky access**
 3. Pipe water into any face of the tower
 4. Place **[[Solar Mirror]]** directly against the tower's side faces - the more the better, up to the optimal count
@@ -51,3 +53,14 @@ The **[[Solar Power Tower]]** is the endgame molten salt generator. It produces 
 - Use **[[Andesite Solar Panel]]** to supplement your kinetic network with free rotational power during the day
 - Chain **[[Kinetic Battery]]** to buffer rotational energy through the night and during rain
 - Build a tall **[[Fermentation Vat]]** to accumulate large biofuel reserves for overnight operation
+
+## Endgame: Steam Turbine
+
+The **[[Steam Turbine]]** converts Steam into rotational force at a scale nothing else in the mod matches. Get Steam flowing to it one of two ways:
+
+- **Early bootstrap:** craft a **[[Firebox Boiler]]** (iron, a furnace, a bucket) and feed it any furnace fuel plus piped-in water - weak per block, but enough to get a small turbine running before you've built a full tower
+- **Full scale:** right-click an existing **[[Solar Power Tower]]** with a wrench to switch it into **Steam mode**. It then produces Steam directly from sunlight with no water needed at all
+
+Build a 7×7 shell of **Turbine Casing** around a column of **Turbine Rotors**, fill each interior layer with **Turbine Blades** in a plus pattern, then pipe steam in from any side face. Brass Blades reach full efficiency with just one per arm; Andesite Blades are cheaper but waste more steam. The turbine can be built standing up or lying on its side, so it fits whatever space you have.
+
+Check the **[[Achievements]]** tab for a guided checklist through the whole mod, from your first Salt to a running Steam Turbine.

@@ -10,3 +10,5 @@ Place the Kinetic Battery in-line with a shaft. It can be oriented on any axis: 
 - When demand **exceeds** supply, the battery discharges to compensate
 
 Use it to buffer the variable output of [[Andesite Solar Panel]] so your machines keep running at night or during rain.
+
+A comparator on the Kinetic Battery outputs a signal proportional to its stored charge.

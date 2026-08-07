@@ -11,7 +11,7 @@ The Andesite Solar Panel generates **rotational force (SU)** from sunlight.
 
 | Condition | Speed | Stress capacity |
 |-----------|-------|-----------------|
-| Morning / Evening | 8 RPM | 1,024 SU |
-| Noon (clear) | 16 RPM | 4,096 SU |
-| Noon (raining) | 8 RPM | 1,024 SU |
+| Morning / Evening | 8 RPM | 128 SU |
+| Noon (clear) | 16 RPM | 256 SU |
+| Noon (raining) | 8 RPM | 128 SU |
 | Night / Thunder | 0 RPM | 0 SU |
