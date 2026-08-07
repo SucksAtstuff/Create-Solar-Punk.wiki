@@ -23,8 +23,8 @@ These blocks are always tracked, with a per-block pollution rate configurable in
 | Blast Furnace | 8 |
 | Blaze Burner *(Create)* | 15 |
 | Steam Engine *(Create)* | 20 |
-| Biomass Gasifier | 5 |
-| Biofuel Engine | 10 |
+| [[Biomass Gasifier]] | 5 |
+| [[Biofuel Engine]] | 10 |
 | [[Firebox Boiler]] | 6 |
 | Diesel Engine *(Create: Diesel Generators)* | 15 |
 | Large Diesel Engine *(Create: Diesel Generators)* | 30 |
