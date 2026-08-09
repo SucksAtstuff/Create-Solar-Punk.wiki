@@ -1,6 +1,6 @@
 # Solar Power Tower
 
-The Solar Power Tower is a large multiblock structure that concentrates reflected sunlight to produce [[Molten Salt|Salt]] or **Steam** at scale. It is the high-throughput successor to the [[Solar Heater]] and rewards a well-built field of [[Solar Mirror|Solar Mirrors]] around it.
+The Solar Power Tower is a large multiblock structure that concentrates reflected sunlight to produce [[Molten Salt|Salt]] or **Steam** at scale. It is the high-throughput successor to the [[Solar Heater]] and rewards a well-built field of [[Solar Mirror]] around it.
 
 ## Mode Toggle
 
