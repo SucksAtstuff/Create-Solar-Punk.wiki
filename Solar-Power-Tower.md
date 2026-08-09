@@ -1,6 +1,6 @@
 # Solar Power Tower
 
-The Solar Power Tower is a large multiblock structure that concentrates reflected sunlight to produce [[Molten Salt|Salt]] or **Steam** at scale. It is the high-throughput successor to the [[Solar Heater]] and rewards careful placement of [[Solar Mirror|Solar Mirror]].
+The Solar Power Tower is a large multiblock structure that concentrates reflected sunlight to produce [[Molten Salt|Salt]] or **Steam** at scale. It is the high-throughput successor to the [[Solar Heater]] and rewards a well-built field of [[Solar Mirror|Solar Mirrors]] around it.
 
 ## Mode Toggle
 
@@ -19,7 +19,11 @@ Place Solar Power Tower blocks in a square footprint (1×1, 2×2, or 3×3) and s
 | 2×2       | 10 blocks |
 | 3×3       | 20 blocks |
 
-> **Minimum size:** the tower requires at least a **3×3 footprint** to produce anything. Smaller towers are structurally valid but inactive.
+> **Minimum size:** the tower requires at least a **3×3 footprint and 3 blocks of height** to produce anything. Smaller towers are structurally valid but inactive.
+
+![Minimum-size Solar Power Tower](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/minimum_solar_power_tower.png)
+
+![Max-size Solar Power Tower](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/max_solar_power_tower.png)
 
 ## Requirements
 
@@ -27,13 +31,24 @@ Place Solar Power Tower blocks in a square footprint (1×1, 2×2, or 3×3) and s
 - Daytime (before 12,000 ticks)
 - No rain or thunderstorm
 - Water supply piped into any face (**Molten Salt mode only** - Steam mode needs no water)
-- [[Solar Mirror|Solar Mirror]] placed against the tower's side faces
+- A field of linked [[Solar Mirror|Solar Mirrors]] nearby for anything beyond baseline output
 
 ## Solar Mirrors
 
-[[Solar Mirror|Solar Mirror]] must be placed **directly touching** one of the four side faces of the tower - no stacking mirrors outward away from the tower. Each adjacent mirror slot on the tower wall can hold one mirror.
+[[Solar Mirror|Solar Mirrors]] are freestanding - place them on the ground anywhere within the tower's search radius, not against its walls. A mirror links automatically if it has open sky above it and a clear line of sight to the tower; once linked, it continuously tracks the sun and reflects it toward the tower.
 
-The tower counts mirrors every 2 seconds. Only mirrors with a clear line of sight to the sky are not required - any mirror touching the wall counts.
+The tower scans for mirrors every 2 seconds. The search radius is a circle centered on the tower:
+
+```
+radius = min(4 + height × 2, 24)
+```
+
+| Height | Search radius |
+|--------|---------------|
+| 5      | 14 blocks     |
+| 10+    | 24 blocks (hard cap) |
+
+A tower will never track more than **128 mirrors** at once, regardless of size (configurable).
 
 ### Efficiency Curve
 
@@ -43,13 +58,13 @@ Mirror efficiency follows a **triangle curve**:
 - **Optimal count → 100% efficiency**
 - **2× optimal → 0% efficiency** (over-mirroring shuts production down)
 
-| Footprint | Optimal mirrors | Maximum mirrors |
-|-----------|-----------------|-----------------|
-| 1×1 (h=5) | 10              | 20              |
-| 2×2 (h=10)| 40              | 80              |
-| 3×3 (h=20)| 120             | 240             |
+| Footprint | Search radius | Optimal mirrors |
+|-----------|----------------|-----------------|
+| 1×1 (h=5) | 14 blocks      | 75              |
+| 2×2 (h=10)| 24 blocks      | 128             |
+| 3×3 (h=20)| 24 blocks      | 128             |
 
-Optimal mirror count = **2 × width × height** (filling half the available wall faces).
+Optimal mirror count scales linearly with how close the tower's search radius is to the 24-block cap, up to the 128-mirror tracking limit. Any tower with height 10+ already sits at the radius cap, so 2×2 and 3×3 towers share the same optimal count - and since 128 is also the hard tracking limit, over-mirroring isn't actually reachable at that size.
 
 ## Production
 

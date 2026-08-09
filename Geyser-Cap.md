@@ -6,6 +6,8 @@ The Geyser Cap harnesses geothermal energy from a **Geyser Vent** and converts i
 
 Find a **Geyser Vent** (spawns naturally in desert, badlands, and savanna biomes) and place a **Geyser Cap** directly on top. It activates automatically with no fuel required.
 
+![Geyser Vent with Geyser Cap](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/geyser.png)
+
 ## Output
 
 | Stat | Value |

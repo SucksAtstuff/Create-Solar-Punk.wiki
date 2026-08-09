@@ -18,6 +18,8 @@ Both orientations work identically: pipe steam in from any side face of the shel
 | Shell footprint | 7×7 |
 | Blades per arm for 100% efficiency | 1 Brass, or more Andesite (see below) |
 
+![Minimum Steam Turbine](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/minimum_steam_turbine.png)
+
 ## Turbine Casing
 
 Craft **Turbine Casing** by right-clicking a **Block of Industrial Iron** with a **Zinc Ingot**, or by running the same combination through a Deployer. Right-click a Turbine Casing with **Glass** (or a Deployer holding glass) to get **Turbine Casing Glass**, letting you see the blades spinning inside.
@@ -29,7 +31,11 @@ Blade type determines how efficiently steam is converted to power:
 - **Andesite Turbine Blade** - cheap, but wastes more steam per unit of power
 - **Brass Turbine Blade** - reaches 100% efficiency with just **one blade per arm**; squeezes the most power out of every bucket of steam
 
-Mixing blade types across arms and layers is fine - efficiency scales smoothly between the two extremes. Both are made with Create's Mechanical Crafting: 6 casings arranged in an L shape (4 across the top row, 2 more under the first two) yields 2 blades per craft:
+Mixing blade types across arms and layers is fine - efficiency scales smoothly between the two extremes.
+
+![Mixed Turbine Blades](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/mixed_turbine_blades.png)
+
+Both blade types are made with Create's Mechanical Crafting: 6 casings arranged in an L shape (4 across the top row, 2 more under the first two) yields 2 blades per craft:
 
 | Blade | Crafted from |
 |-------|--------------|

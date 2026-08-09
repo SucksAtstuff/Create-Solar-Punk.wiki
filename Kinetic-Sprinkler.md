@@ -25,6 +25,10 @@ Place the sprinkler with a shaft connected on top and fluid piped into any face.
 | Fluid tank | 4,000 mB |
 | Fluid consumption | 100 mB per cycle (1 cycle/second) |
 
+![Kinetic Sprinkler running on water](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/sprinkler_water.png)
+
 ## Fertilizer Mode
 
 Loading **[[Fertilizer|Biochar]]** instead of Water switches the sprinkler to forced-growth mode: every valid crop in range advances a growth stage every cycle, instead of just getting a random growth chance. This is much faster than plain water but consumes Fertilizer, which has to be made from [[Biochar]].
+
+![Kinetic Sprinkler running on Fertilizer](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/sprinkler_fertiziler.png)
