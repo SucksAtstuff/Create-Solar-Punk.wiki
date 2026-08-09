@@ -31,11 +31,11 @@ Place Solar Power Tower blocks in a square footprint (1×1, 2×2, or 3×3) and s
 - Daytime (before 12,000 ticks)
 - No rain or thunderstorm
 - Water supply piped into any face (**Molten Salt mode only** - Steam mode needs no water)
-- A field of linked [[Solar Mirror|Solar Mirrors]] nearby for anything beyond baseline output
+- A field of linked [[Solar Mirror]] nearby for anything beyond baseline output
 
 ## Solar Mirrors
 
-[[Solar Mirror|Solar Mirrors]] are freestanding - place them on the ground anywhere within the tower's search radius, not against its walls. A mirror links automatically if it has open sky above it and a clear line of sight to the tower; once linked, it continuously tracks the sun and reflects it toward the tower.
+[[Solar Mirror]] are freestanding - place them on the ground anywhere within the tower's search radius, not against its walls. A mirror links automatically if it has open sky above it and a clear line of sight to the tower; once linked, it continuously tracks the sun and reflects it toward the tower.
 
 The tower scans for mirrors every 2 seconds. The search radius is a circle centered on the tower:
 
