@@ -41,7 +41,7 @@ The **[[Solar Power Tower]]** is the endgame molten salt generator. It produces 
 1. Build a **3×3 footprint** of Solar Power Tower blocks stacked at least 3 blocks high (use the item while looking at an existing tower's side to auto-fill a column)
 2. Ensure the **top block has clear sky access**
 3. Pipe water into any face of the tower
-4. Place **[[Solar Mirror|Solar Mirrors]]** on the ground around the tower, within its search radius - they link automatically as long as they have open sky and a clear line of sight to the tower
+4. Place **[[Solar Mirror]]** on the ground around the tower, within its search radius - they link automatically as long as they have open sky and a clear line of sight to the tower
 5. The tower converts water into Molten Salt during daytime only; rain and thunderstorms pause production
 
 **Mirror sweet spot:** for a max-size 3×3×20 tower the optimal count is 128 mirrors, which is also the hard tracking limit - build toward that and you can't over-mirror at max size. Smaller towers have a smaller search radius and a lower optimal count; see [[Solar Power Tower]] for the exact numbers.
@@ -68,7 +68,7 @@ Build a 7×7 shell of **Turbine Casing** around a column of **Turbine Rotors**, 
 
 The **[[Fusion Reactor]]** dwarfs a Steam Turbine's output, but needs its own supply chain first:
 
-1. Mine **[[Lithium and Beryllium|Lithium Ore]]** (any Overworld biome, Y=-32 to 32) or Mix Salt with Water over a superheated Blaze Burner for Lithium Dust directly
+1. Mine **[[Lithium and Beryllium]]** (any Overworld biome, Y=-32 to 32) or Mix Salt with Water over a superheated Blaze Burner for Lithium Dust directly
 2. Smelt Lithium (and any bonus Beryllium Dust that comes along with it) into Ingots
 3. Set up a second Mixer to turn Water and a Copper Ingot into **Deuterium** over a heated Blaze Burner
 4. Craft a Fusion Reactor Core, then build the fixed 210-block Casing shell and 42-module Blanket band around it
