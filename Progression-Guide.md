@@ -15,6 +15,7 @@
 8. Place the Heat Battery adjacent to a Create boiler: it acts as the heat source automatically
 9. For electricity, place a **[[Brass Solar Panel]]** with full sky access and connect it to your FE network
 10. Set up a water supply piped into the Solar Heater's side: it will auto-produce salt via evaporation (250 mB water every 10 seconds)
+11. Once you have Molten Salt to spare, a **[[Crystallizer]]** turns it (plus a little water) straight back into Salt in bulk - much faster than waiting on evaporation
 
 ## Biofuel Chain
 
@@ -63,4 +64,16 @@ The **[[Steam Turbine]]** converts Steam into rotational force at a scale nothin
 
 Build a 7×7 shell of **Turbine Casing** around a column of **Turbine Rotors**, fill each interior layer with **Turbine Blades** in a plus pattern, then pipe steam in from any side face. Brass Blades reach full efficiency with just one per arm; Andesite Blades are cheaper but waste more steam. The turbine can be built standing up or lying on its side, so it fits whatever space you have.
 
-Check the **[[Achievements]]** tab for a guided checklist through the whole mod, from your first Salt to a running Steam Turbine.
+## True Endgame: Fusion Reactor
+
+The **[[Fusion Reactor]]** dwarfs a Steam Turbine's output, but needs its own supply chain first:
+
+1. Mine **[[Lithium and Beryllium|Lithium Ore]]** (any Overworld biome, Y=-32 to 32) or Mix Salt with Water over a superheated Blaze Burner for Lithium Dust directly
+2. Smelt Lithium (and any bonus Beryllium Dust that comes along with it) into Ingots
+3. Set up a second Mixer to turn Water and a Copper Ingot into **Deuterium** over a heated Blaze Burner
+4. Craft a Fusion Reactor Core, then build the fixed 210-block Casing shell and 42-module Blanket band around it
+5. Pipe Deuterium and feed Lithium Dust into the Core, and place a lever anywhere on the outer shell to throttle it up
+
+Mix Lithium Breeder and Beryllium Reflector modules in the Blanket band to land wherever you want between steady/efficient and hot/high-output - see [[Fusion Reactor]] for the exact numbers.
+
+Check the **[[Achievements]]** tab for a guided checklist through the whole mod, from your first Salt to a running Steam Turbine and, eventually, a Fusion Reactor.

@@ -63,3 +63,7 @@ If the condensate tank fills up completely, the turbine shuts down until it's pi
 ## Wrench Behaviour
 
 Sneak + right-click any turbine block with a Create wrench to break the whole multiblock and collect its blocks.
+
+## Compatibility: Northstar Redux
+
+With **Create: Northstar Redux** installed, the turbine can also burn its **Liquid Hydrogen** as an alternative fuel, at the same rate as Steam. Pipe it in the same way you would Steam - just not both at once, the Steam tank has to fully drain before switching fuels.

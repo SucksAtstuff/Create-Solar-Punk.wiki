@@ -6,7 +6,7 @@ A NeoForge mod for Minecraft 1.21.1 that adds solar energy generation, thermal s
 
 - Minecraft 1.21.1
 - NeoForge 21.1.228+
-- Create 6.0.4+
+- Create 6.0.9+
 
 ## Overview
 
@@ -22,6 +22,11 @@ Create: Solarpunk lets you harness sunlight, geothermal energy, and organic matt
 **Steam Chain:**
 1. Toggle a **Solar Power Tower** into Steam mode with a wrench, or build a cheap **Firebox Boiler** for an early-game bootstrap
 2. Pipe Steam into a **Steam Turbine** multiblock to generate rotational force
+
+**Endgame:**
+1. Quench Molten Salt with Water in a **Crystallizer** for fast, bulk Salt production
+2. Mine or brine-mix **Lithium**, smelt it into ingots, and craft **Deuterium** and Blanket modules
+3. Build a **Fusion Reactor** for a Steam output that dwarfs everything else in the mod
 
 **Biofuel Chain:**
 1. Craft **Biomass** from organic matter
@@ -45,10 +50,15 @@ Create: Solarpunk lets you harness sunlight, geothermal energy, and organic matt
 - [[Solar Power Tower]]
 - [[Solar Mirror]]
 - [[Heat Battery]]
+- [[Crystallizer]]
 
 ### Steam
 - [[Steam Turbine]]
 - [[Firebox Boiler]]
+
+### Endgame
+- [[Fusion Reactor]]
+- [[Lithium and Beryllium]]
 
 ### Electricity
 - [[Andesite Solar Panel]]

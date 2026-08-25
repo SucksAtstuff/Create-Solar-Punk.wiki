@@ -8,10 +8,15 @@
 - [[Solar Power Tower]]
 - [[Solar Mirror]]
 - [[Heat Battery]]
+- [[Crystallizer]]
 
 **Steam**
 - [[Steam Turbine]]
 - [[Firebox Boiler]]
+
+**Endgame**
+- [[Fusion Reactor]]
+- [[Lithium and Beryllium]]
 
 **Electricity**
 - [[Andesite Solar Panel]]
