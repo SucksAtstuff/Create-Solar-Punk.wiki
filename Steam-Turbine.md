@@ -1,69 +1,87 @@
 # Steam Turbine
 
-The Steam Turbine is a multiblock that converts piped-in **Steam** into rotational force (SU). It is fed by a [[Solar Power Tower]] in Steam mode or a [[Firebox Boiler]].
+The Steam Turbine is a multiblock that burns **Steam** to make large amounts of **rotational force**. A full-size one outputs more than a max-size Create steam engine.
 
-## Building the Turbine
-
-Build a **7×7 shell** of **Turbine Casing** (or **Turbine Casing Glass**) around a column of **Turbine Rotor** blocks running down the center. Fill each interior layer around a rotor with **Turbine Blades** in a plus pattern - two blades per arm, four arms per layer.
-
-The turbine can be built along **any of the three axes**:
-
-- **Vertical (Y axis)** - the standard orientation, shell rises straight up
-- **Horizontal (X or Z axis)** - build the same 7×7 shell lying on its side, along the East/West or North/South axis
-
-Both orientations work identically: pipe steam in from any side face of the shell, rotational power exits from the end of the rotor column (the top, for a vertical build), and condensate water drains from the opposite end.
-
-| Stat | Value |
-|------|-------|
-| Shell footprint | 7×7 |
-| Blades per arm for 100% efficiency | 1 Brass, or more Andesite (see below) |
+Steam can come from a [[Firebox Boiler]], a [[Solar Power Tower]] in Steam mode, a [[Fusion Reactor]], or the leftover Steam from a [[Crystallizer]].
 
 ![Minimum Steam Turbine](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/minimum_steam_turbine.png)
 
-## Turbine Casing
+## Parts
 
-Craft **Turbine Casing** by right-clicking a **Block of Industrial Iron** with a **Zinc Ingot**, or by running the same combination through a Deployer. Right-click a Turbine Casing with **Glass** (or a Deployer holding glass) to get **Turbine Casing Glass**, letting you see the blades spinning inside.
+| Part | How to get it |
+|------|---------------|
+| **Turbine Casing** | Use a Zinc Ingot on a Block of Industrial Iron (by hand or with a Deployer) |
+| **Turbine Casing Glass** | Use Glass on a Turbine Casing. Works exactly like Casing, but you can see inside |
+| **Turbine Rotor** | Crafting: Shaft on top, Turbine Casing, Andesite Alloy, Turbine Casing in the middle, Shaft on the bottom |
+| **Andesite Turbine Blade** | Mechanical Crafting: 6 Andesite Casing (4 in the top row, 2 under the first two) makes 2 blades |
+| **Brass Turbine Blade** | Same shape, with Brass Casing |
 
-## Turbine Blades
+## Building It
 
-Blade type determines how efficiently steam is converted to power:
+The turbine is a 7×7 tube of Casing built in layers, with a column of Turbine Rotors down the middle. From the bottom up:
 
-- **Andesite Turbine Blade** - cheap, but wastes more steam per unit of power
-- **Brass Turbine Blade** - reaches 100% efficiency with just **one blade per arm**; squeezes the most power out of every bucket of steam
+1. **Floor:** a full 7×7 layer of Casing.
+2. **Blade layers (1 to 20):** a 7×7 ring of Casing with a Turbine Rotor in the center. Put a Turbine Blade on each of the rotor's **four sides** (north, south, east and west).
+3. **Cap:** a 7×7 layer of Casing with one Turbine Rotor in the center. The power comes out of this rotor's shaft.
 
-Mixing blade types across arms and layers is fine - efficiency scales smoothly between the two extremes.
+The smallest working turbine is a floor, one blade layer and a cap. The turbine checks its structure every 2 seconds, and goggles on any rotor tell you if something's missing.
+
+Blades are 2 blocks long. Place the blade in the space next to the rotor; it turns to face the right way by itself.
+
+### On Its Side
+
+You can also build the turbine **lying down**, along the east-west or north-south axis. Build the same layers sideways; it works exactly the same.
+
+## Blades and Efficiency
+
+Each arm with a blade adds to the turbine's efficiency:
+
+- a **Brass Blade** counts fully;
+- an **Andesite Blade** counts 70%.
+
+**One Brass Blade on every arm gives 100% efficiency.** With no blades at all, the turbine runs at 10%. Mixing blade types is fine; efficiency falls in between.
+
+Low efficiency costs you twice: the turbine makes less SU **and** burns more Steam for it.
 
 ![Mixed Turbine Blades](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/mixed_turbine_blades.png)
 
-Both blade types are made with Create's Mechanical Crafting: 6 casings arranged in an L shape (4 across the top row, 2 more under the first two) yields 2 blades per craft:
+## Output
 
-| Blade | Crafted from |
-|-------|--------------|
-| Andesite Turbine Blade | Andesite Casing (mechanical crafting) |
-| Brass Turbine Blade | Brass Casing (mechanical crafting) |
+Every blade layer adds speed, power and Steam use.
 
-## Production
+| Blade layers | Speed | Stress capacity (100% efficiency) | Steam use |
+|--------------|-------|-----------------------------------|-----------|
+| 1 | 8 RPM | 4,096 SU | 2 mB/t |
+| 5 | 24 RPM | 36,864 SU | 6 mB/t |
+| 10 | 44 RPM | 123,904 SU | 11 mB/t |
+| 15 | 64 RPM | 262,144 SU | 16 mB/t |
+| 20 (max) | 64 RPM | **344,064 SU** | 21 mB/t |
 
-Bigger turbines (more rotor layers stacked between the master rotor and the cap) generate more of everything - taller (or, for a horizontal build, longer) turbines both produce more SU and consume more steam.
+Speed rises 4 RPM per layer (counting the cap) and tops out at 64 RPM.
 
-- **Speed**: scales with structure height, capped at **64 RPM**
-- **Stress capacity**: scales with structure height and **blade efficiency** - 10% of the base value with no blades at all, up to 100% with a full set of Brass Blades (one per arm, every layer)
-- **Steam consumption**: scales with structure height; less-efficient blade mixes waste more steam per layer for the same output. A fully built turbine at full Brass efficiency consumes roughly 21 mB/t, matching one max-size Solar Power Tower in Steam mode at noon
-- **Condensate water**: produced at a ratio of 10 mB steam consumed → 1 mB water. Condensate drains from the bottom (or the negative end, for horizontal builds)
+If you supply less Steam than the turbine wants, it still runs, but its SU drops to match. Goggles show this as **Steam Supply**.
 
-If the condensate tank fills up completely, the turbine shuts down until it's piped out - keep a drain connected.
+A full-size turbine uses exactly what one max-size [[Solar Power Tower]] makes in Steam mode.
 
-## Fluid I/O
+## Water
 
-| Tank | Capacity | Fill | Drain |
-|------|----------|------|-------|
-| Steam | 16,000 mB | any side face | - |
-| Condensate | 8,000 mB | - | bottom / negative end |
+Burnt Steam turns back into Water: **1 mB of Water for every 10 mB of Steam**. You have to pipe it out. **If the water tank fills up, the turbine stops.**
 
-## Wrench Behaviour
+## Pipes
 
-Sneak + right-click any turbine block with a Create wrench to break the whole multiblock and collect its blocks.
+Connect pipes to **any Casing block**. Steam goes in, and Water comes out.
 
-## Compatibility: Northstar Redux
+| Tank | Size |
+|------|------|
+| Steam | 16,000 mB |
+| Water | 8,000 mB |
 
-With **Create: Northstar Redux** installed, the turbine can also burn its **Liquid Hydrogen** as an alternative fuel, at the same rate as Steam. Pipe it in the same way you would Steam - just not both at once, the Steam tank has to fully drain before switching fuels.
+## Liquid Hydrogen
+
+With Create: Northstar Redux installed, the turbine can also burn **Liquid Hydrogen**, at the same rate as Steam. It can't hold both at once: let the tank run dry before switching fuels.
+
+## Other Info
+
+- While running, the static blades hide and spinning blades are drawn instead.
+- Sneak-right-click any part with a Wrench to pick it up.
+- Advancements: "Steam Powered" for building one, and "Waterlogged" if you let it flood.

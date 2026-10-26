@@ -1,31 +1,41 @@
 # Crystallizer
 
-The Crystallizer is a brass-tier machine that quenches **Molten Salt** with **Water**, crystallizing it back into **Salt** and flashing off a bit of **Steam** as a byproduct. It's a much faster bulk alternative to the [[Solar Heater]]'s slow passive evaporation trickle - and unlike the Heater, it works day or night, since cooling doesn't need sunlight.
+The Crystallizer cools **Molten Salt** with **Water** and turns it back into **Salt**, with a little **Steam** left over. It's a much faster source of Salt than evaporating Water in a [[Solar Heater]], and it works day and night.
+
+![Crystallizer making Salt](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/crystallizer_in_use_salt.png)
 
 ## Crafting
 
-| Recipe | Result |
-|--------|--------|
-| 4 Brass Ingot (corners) + 2 Glass Pane + 2 Brass Casing + 1 Fluid Tank (center), 3×3 shaped | 1 Crystallizer |
+| Row | Items |
+|-----|-------|
+| Top | Brass Sheet, Glass Pane, Brass Sheet |
+| Middle | Brass Casing, Fluid Tank, Brass Casing |
+| Bottom | Brass Sheet, Glass Pane, Brass Sheet |
 
-## Default Recipe
+## Recipe
 
-| Input A | Input B | Result | Byproduct | Time |
-|---------|---------|--------|-----------|------|
-| 100 mB Molten Salt | 50 mB Water | 4 Salt | 25 mB Steam | 100 ticks (5s) |
+| Fluid in | Fluid in | Result | Leftover | Time |
+|----------|----------|--------|----------|------|
+| 100 mB Molten Salt | 50 mB Water | 4 Salt | 25 mB Steam | 5 seconds |
 
-Pipe both fluids in from any side - inputs aren't tied to specific faces, the machine just needs both tanks filled. Collect Salt from the output slot (a hopper underneath works fine) and Steam from any face.
+## Using It
 
-## Fluid I/O
+- Pipe **both fluids into any side**. It sorts them into the right tanks by itself.
+- Salt goes to the output slot. Take it by hand, or with a hopper or funnel.
+- Pipe the **Steam** out of any side, or it fills up and the machine stops. A [[Steam Turbine]] can use it.
 
-| Tank | Capacity | Fill | Drain |
-|------|----------|------|-------|
-| Input A | 4,000 mB | any face | - |
-| Input B | 4,000 mB | any face | - |
-| Byproduct output | 4,000 mB | - | any face |
+| Tank | Size |
+|------|------|
+| First fluid in | 4,000 mB |
+| Second fluid in | 4,000 mB |
+| Leftover fluid out | 4,000 mB |
 
-All three tank capacities share one config option and scale together.
+It hisses each time it finishes a batch.
 
-## Recipe-Driven
+## Why Turn Molten Salt Back Into Salt?
 
-The Crystallizer runs off its own dedicated recipe type: two fluid inputs (Input B and the byproduct are both optional) and an item result. This isn't hardcoded to Molten Salt - modpacks and datapacks can register additional recipes for the same machine without any code changes, and anything registered shows up in JEI automatically.
+Molten Salt from a [[Solar Power Tower]] gives you a lot of cheap Salt this way. You can use it for more [[Heat Battery]] blocks, or mix it into Lithium Dust for the [[Fusion Reactor]] (see [[Lithium and Beryllium]]).
+
+## Custom Recipes
+
+The Crystallizer uses its own recipe type (`solarpunk:crystallizing`): one or two fluids in, an item out, and an optional leftover fluid. Modpacks and datapacks can add their own recipes, and they show up in JEI.

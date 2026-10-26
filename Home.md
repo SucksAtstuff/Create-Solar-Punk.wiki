@@ -1,84 +1,66 @@
 # Create: Solarpunk
 
-A NeoForge mod for Minecraft 1.21.1 that adds solar energy generation, thermal storage, biofuel production, and an optional global warming system to the Create ecosystem.
+A NeoForge mod for Minecraft 1.21.1 that adds renewable power to the Create ecosystem: solar panels, solar heat and thermal storage, steam turbines, biofuel, geothermal power, nuclear fusion, a Particle Accelerator, and an optional global warming system.
+
+This wiki is written for **version 2.0**. If you're watching an older video or guide, some recipes will be different - JEI always shows the current ones, and every machine has a Ponder scene (hold **W** while hovering over it).
 
 ## Requirements
 
 - Minecraft 1.21.1
 - NeoForge 21.1.228+
-- Create 6.0.9+
+- Create 6.0.10+
+- GeckoLib 4.7.2+
 
-## Overview
+Optional mods that add features are listed on the [[Compatibility]] page.
 
-Create: Solarpunk lets you harness sunlight, geothermal energy, and organic matter to power your Create factory. The main energy chains are:
+## How Everything Fits Together
 
-**Solar Heat Chain:**
-1. Find or produce **Salt** in arid biomes
-2. Melt it in a **Solar Heater** into Molten Salt
-3. Scale up with a **Solar Power Tower** and **Solar Mirrors** for high-volume production
-4. Pipe Molten Salt into a **Heat Battery** to heat a Create boiler
-5. Use **Solar Panels** to generate rotational force or Forge Energy directly from sunlight
+There are several independent ways to make power. You don't need all of them - pick whichever suits your base, and grow into the bigger ones.
 
-**Steam Chain:**
-1. Toggle a **Solar Power Tower** into Steam mode with a wrench, or build a cheap **Firebox Boiler** for an early-game bootstrap
-2. Pipe Steam into a **Steam Turbine** multiblock to generate rotational force
+**Solar panels** - the simplest option.
+- [[Andesite Solar Panel]] makes rotational force (SU) by day
+- [[Kinetic Battery]] stores SU to cover the night
+- [[Brass Solar Panel]] makes Forge Energy (FE) for mods that use it
 
-**Endgame:**
-1. Quench Molten Salt with Water in a **Crystallizer** for fast, bulk Salt production
-2. Mine or brine-mix **Lithium**, smelt it into ingots, and craft **Deuterium** and Blanket modules
-3. Build a **Fusion Reactor** for a Steam output that dwarfs everything else in the mod
+**Solar heat** - sunlight melts Salt, and the hot salt runs Create's boilers.
+1. Find or make [[Salt]]
+2. Melt it into Molten Salt in a [[Solar Heater]]
+3. Pipe Molten Salt into a [[Heat Battery]] under a Create Fluid Tank boiler
+4. Scale up with a [[Solar Power Tower]] and a field of [[Solar Mirror]]s
+5. Turn spare Molten Salt back into Salt with a [[Crystallizer]]
 
-**Biofuel Chain:**
-1. Craft **Biomass** from organic matter
-2. Burn it in a **Biomass Gasifier** for immediate SU, or ferment it...
-3. Feed biomass and water into a **Fermentation Vat** to produce liquid Biofuel
-4. Burn the Biofuel in a **Biofuel Engine** for sustained SU output
-5. Gasifier byproduct **Biochar** feeds a **Kinetic Sprinkler** (as Fertilizer) for forced crop growth
+**Steam** - a big turbine that outputs a lot of SU.
+1. Make Steam in a [[Firebox Boiler]] (early), a [[Solar Power Tower]] in Steam mode, or a [[Fusion Reactor]]
+2. Burn it in a [[Steam Turbine]]
 
-**Passive Geothermal:**
-- Find a **Geyser Vent** in desert, badlands, or savanna biomes
-- Place a **Geyser Cap** on top for free, always-on rotational power
+**Biofuel** - power that doesn't care about the sun.
+1. Crush or mill plants into [[Biomass]]
+2. Burn it in a [[Biomass Gasifier]], or ferment it into Biofuel in a [[Fermentation Vat]] and burn that in a [[Biofuel Engine]]
+3. Use the [[Biochar]] the Gasifier leaves behind to make Fertilizer for a [[Kinetic Sprinkler]]
 
-**Global Warming (optional):**
-- An opt-in pollution system - active machines slowly turn the land around them into a dead wasteland unless cleaned up with trees or a **Biofilter**
+**Geothermal** - free power if you find a vent.
+- Put a [[Geyser Cap]] on a Geyser Vent
 
-## Pages
+**Endgame**
+- [[Lithium and Beryllium]] - the metals for fusion
+- [[Fusion Reactor]] - turns Deuterium and Lithium into huge amounts of Steam
+- [[Particle Accelerator]] - smashes items together into rarer materials, including Tritium for the reactor
 
-### Solar Heat
-- [[Salt]]
-- [[Solar Heater]]
-- [[Solar Power Tower]]
-- [[Solar Mirror]]
-- [[Heat Battery]]
-- [[Crystallizer]]
+**Optional**
+- [[Global Warming]] - a pollution system that's off by default. Fuel-burning machines slowly kill the land around them, and the [[Biofilter]] cleans it up
 
-### Steam
-- [[Steam Turbine]]
-- [[Firebox Boiler]]
+## Guides
 
-### Endgame
-- [[Fusion Reactor]]
-- [[Lithium and Beryllium]]
+- [[Progression Guide]] - a suggested path from your first Salt to a Fusion Reactor
+- [[Achievements]] - the mod's advancement tab
+- [[Display Links]] - which machines can show their stats on Create displays
+- [[Compatibility]] - optional mods and what they add
 
-### Electricity
-- [[Andesite Solar Panel]]
-- [[Brass Solar Panel]]
-- [[Kinetic Battery]]
+## A Note on Stress Units
 
-### Biofuel
-- [[Biomass Gasifier]]
-- [[Fermentation Vat]]
-- [[Biofuel Engine]]
-- [[Biochar]]
-- [[Kinetic Sprinkler]]
+Create measures a generator's stress capacity "per RPM". This wiki always gives the **total SU** you'll see in your network (capacity × speed), along with the speed. For example, an Andesite Solar Panel at noon gives 4,096 SU at 16 RPM.
 
-### Geothermal
-- [[Geyser Cap]]
+## Links
 
-### Global Warming
-- [[Global Warming]]
-- [[Biofilter]]
-
-### Guides
-- [[Progression Guide]]
-- [[Achievements]]
+- [Report a bug or suggest something](https://github.com/SucksAtstuff/Create-Solar-Punk/issues)
+- [Progress board](https://app.milanote.com/1WkoDV1EO0yY5F?p=lX3oRKKq2ax) - what's being worked on between releases

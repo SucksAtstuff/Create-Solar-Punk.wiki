@@ -1,29 +1,32 @@
 # Biofilter
 
-The Biofilter is a brass-tier machine that actively scrubs pollution from the chunks around it, reversing [[Global Warming]] decay over time. It only has an effect when the global warming system is enabled in the config.
+The Biofilter uses **rotational force** to scrub pollution out of the chunks around it, undoing [[Global Warming]] damage over time. It only does something when Global Warming is turned on.
 
 ## Crafting
 
-| Recipe | Result |
-|--------|--------|
-| 4 Gravel (corners) + 3 Moss Block (edges) + 1 Brass Casing (center) + 1 Shaft (bottom center) | 1 Biofilter |
+| Row | Items |
+|-----|-------|
+| Top | Gravel, Moss Block, Gravel |
+| Middle | Moss Block, Brass Casing, Moss Block |
+| Bottom | Gravel, Shaft, Gravel |
 
-## Usage
+## Using It
 
-Connect rotational power to the Biofilter's shaft. While powered and Global Warming is enabled, it draws stress from the kinetic network and removes pollution from every chunk within its radius once per second.
+Connect a shaft to its **bottom**. While it spins, it removes pollution from **every chunk within 32 blocks**, once a second.
 
-| Stat | Value |
-|------|-------|
-| Stress consumption | 256 SU while running |
-| Absorption rate | 10 pollution/second per chunk in range |
-| Radius | 32 blocks |
+The faster it spins, the faster it cleans, and the more stress it uses:
 
-Both the absorption rate and radius are configurable (`biofilter_absorption_per_second`, `biofilter_radius_blocks`).
+| Speed | Pollution removed per second (each chunk) | Stress used |
+|-------|-------------------------------------------|-------------|
+| 16 RPM | 10 | 4,096 SU |
+| 64 RPM | 40 | 16,384 SU |
+| 256 RPM | 160 | 65,536 SU |
 
-## Goggle Overlay
+Several Biofilters stack: each one cleans on its own.
 
-Wearing goggles and looking at a Biofilter shows the current pollution level of its chunk and how fast the filter is removing it.
+## Info
 
-## Effect
+- Goggles show the pollution level of its chunk and how fast it's cleaning.
+- It makes a sound while running.
 
-As pollution in a chunk drops, decayed blocks gradually heal back toward their original state, and once a chunk falls back below the decay threshold its biome restores to what it was before. See [[Global Warming]] for the full decay/healing cycle.
+The cleaning rate and range can be changed in the config (`biofilter_absorption_per_rpm`, `biofilter_radius_blocks`).

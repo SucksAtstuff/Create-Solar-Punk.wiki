@@ -1,38 +1,38 @@
 # Solar Mirror
 
-The Solar Mirror is a freestanding heliostat that reflects sunlight toward a [[Solar Power Tower]]. Unlike most machines, it isn't attached to anything - it links to a nearby tower automatically once it can see it.
+The Solar Mirror is a sun-tracking mirror (a heliostat) that reflects sunlight onto a [[Solar Power Tower]]. A tower doesn't produce anything without them.
 
-## Placement
+## Crafting
 
-Solar Mirrors can only be placed on the floor (right-click the top face of a block). The mirror's post and reflective plate poke up into the cell above it, so:
+Made by **sequenced assembly**, starting from an Iron Sheet:
 
-- There must be a free block of space directly above wherever you place it
-- Once placed, that space above is reserved - nothing else can be built there while the mirror stands
-- Breaking either half of the mirror removes the whole thing
+1. Deploy a Glass Pane
+2. Deploy a Cogwheel
+3. Press
+
+## Placing
+
+- Mirrors go **on the ground**: place them on the top of a block.
+- A mirror is **two blocks tall**: its post and mirror stick up into the block above, so that space has to be free.
+- Breaking either half breaks the whole mirror. Sneak-right-click it with a Wrench to pick it up.
 
 ## Linking
 
-A tower automatically scans for mirrors every 2 seconds within a circular radius around itself (see [[Solar Power Tower]] for how that radius scales with height). A mirror links to the first tower that finds it and satisfies both:
+You don't connect mirrors by hand. Every 2 seconds, each tower looks for mirrors within its search radius (see [[Solar Power Tower]]). A mirror links to a tower when it has:
 
-- **Open sky** directly above the mirror
-- **A clear line of sight** to the tower - other blocks in the way (terrain, walls, other structures) block the link
+- **open sky** above it, and
+- a **clear line of sight** to the tower. Terrain, walls or other buildings in between block it.
 
-A mirror can only be linked to one tower at a time. If a linked mirror loses sky access or line of sight (something gets built in the way), it unlinks and becomes available again.
+A mirror links to one tower at a time. If something later blocks its sky or its view of the tower, it unlinks and can link to another tower.
 
-## Sun Tracking
+## Tracking the Sun
 
-Once linked, a mirror continuously reorients itself like a real dual-axis heliostat:
+Once linked, a mirror moves on its own all day:
 
-- The **post** yaws to face the tower
-- The **plate** tilts to bisect the angle between the sun and the tower
+- the **post** turns to face the tower, and
+- the **mirror** tilts to bounce the sun toward it.
 
-This happens automatically, all day, with no input from the player - the mirror just needs to stay linked.
+## Tips
 
-## Wrench Behaviour
-
-Sneak + right-click with a Create wrench to break the mirror and drop it as an item.
-
-## Notes
-
-- Mirrors are purely passive otherwise - no fuel, no inventory, no player interaction beyond placing and breaking them.
-- The old behavior of placing mirrors directly against a tower's walls no longer exists - mirrors are always freestanding now.
+- Spread mirrors out in rings around the tower so they don't block each other's view.
+- Don't add more mirrors than the tower's ideal number: past that, efficiency goes back down. The [[Solar Power Tower]] page has the numbers, and goggles on the tower show its current efficiency.

@@ -1,104 +1,100 @@
 # Global Warming
 
-The global warming system is **disabled by default**. Enable it in the config under `[global_warming]`.
+Global Warming is an optional pollution system. It's **off by default**: turn it on in the config with `enabled = true` under `[global_warming]`.
 
-When active, machines that burn fuel or generate heat emit black smoke and accumulate **pollution** in the chunks around them. Let it build up long enough and the land starts to die - grass withers, dirt crumbles to ash, plants vanish, and the biome itself converts to a dead wasteland. Cleaning up the pollution reverses the damage over time.
+When it's on, machines that burn fuel give off black smoke and **pollute** the chunks around them. Let pollution build up and the land dies: grass withers, dirt turns to ash, plants disappear and the biome becomes a wasteland. Clean it up and the land slowly recovers.
 
-The system is designed to make renewable energy the only sustainable long-term choice.
+The idea is simple: burn fuel and you pay for it; renewable power is the only clean long-term option.
 
 ---
 
 ## Pollution Sources
 
-### Explicit Sources
+Every second, each **running** pollution source adds its pollution to **every chunk within 64 blocks** of it. Machines that can be lit or unlit only pollute while lit, and only sources in chunks near players count.
 
-These blocks are always tracked, with a per-block pollution rate configurable in `per_block_pollution`:
+### Built-in Sources
 
-| Block | Default rate (per second) |
-|-------|--------------------------|
+| Block | Pollution per second |
+|-------|----------------------|
 | Campfire | 2 |
 | Soul Campfire | 3 |
-| Furnace | 5 |
 | Smoker | 4 |
+| Furnace | 5 |
 | Blast Furnace | 8 |
-| Blaze Burner *(Create)* | 15 |
-| Steam Engine *(Create)* | 20 |
 | [[Biomass Gasifier]] | 5 |
-| [[Biofuel Engine]] | 10 |
 | [[Firebox Boiler]] | 6 |
-| Diesel Engine *(Create: Diesel Generators)* | 15 |
-| Large Diesel Engine *(Create: Diesel Generators)* | 30 |
-| Huge Diesel Engine *(Create: Diesel Generators)* | 50 |
+| [[Biofuel Engine]] | 10 |
+| Blaze Burner (Create) | 15 |
+| Steam Engine (Create) | 20 |
+| Diesel Engine (Create: Diesel Generators) | 15 |
+| Large Diesel Engine (Create: Diesel Generators) | 30 |
+| Huge Diesel Engine (Create: Diesel Generators) | 50 |
+| Portable Engine, any color (Create: Aeronautics) | 15 |
 
-Diesel engine entries only take effect if Create: Diesel Generators is installed; they have no effect otherwise.
+Entries from other mods only apply when that mod is installed.
 
-### Create Aeronautics
+Create: Aeronautics engines on a moving airship pollute the real chunks under the airship.
 
-All 16 dye-colour variants of the **Portable Engine** are tracked when Create Aeronautics is installed. Their rate is controlled by a single config entry (`aeronautics_portable_engine_pollution_per_second`, default **15**) that applies to all colours. Engines on an airship correctly accumulate pollution in the real-world chunk beneath the airship, even though they run in a simulated sublevel.
+### Other Mods' Machines
 
-### Blacklist
+Blocks from any mod whose ID contains one of these words are counted automatically, at **3 per second**:
 
-Block IDs in `pollution_blacklist` never count as pollution sources, even if they're in the explicit list above or matched by an auto-detect keyword. By default this excludes **Create: New Age's Generator Coil** (`create_new_age:generator_coil`), which would otherwise be caught by the `generator` auto-detect keyword despite not actually burning anything.
+`furnace`, `engine`, `motor`, `boiler`, `burner`, `kiln`, `forge`, `oven`, `incinerator`, `smokestack`, `generator`
 
-### Auto-Detection
+Only blocks with a block entity (real machines) count, so decorative blocks with these names are ignored.
 
-Any block from any mod whose registry name contains a combustion-related keyword is automatically treated as a pollution source, even with no explicit compatibility. This covers most engines, furnaces, and similar machines from mods not listed above.
+### Never Counted
 
-Default keywords: `furnace`, `engine`, `motor`, `boiler`, `burner`, `kiln`, `forge`, `oven`, `incinerator`, `smokestack`, `generator`
-
-Auto-detected blocks emit a low fallback rate (default **3 per second**) and only count if they have internal state (a block entity) - purely decorative blocks with matching names are ignored.
-
-Blocks already in the explicit sources list above are never double-counted.
-
----
-
-## Effects
-
-Pollution spreads outward from each active source in a configurable radius (default 64 blocks). Each affected chunk accumulates a running total.
-
-Once a chunk crosses the **decay threshold** (default 10,000 units), it begins to degrade on a regular interval:
-
-- Grass block - Dead Grass - Ruined Dirt - Ash Block
-- Leaves drop away
-- Flowers wither to dead bushes
-- Grasses and ferns disappear
-
-When the chunk is pushed far enough past the threshold, its **biome converts** to a dead wasteland (default: Badlands).
-
-Trees slow the spread - each leaf block in a chunk absorbs a small amount of pollution per interval before dying off.
+Blocks on the blacklist never pollute, even if they match the list or a keyword. By default it contains Create: New Age's **Generator Coil**, which has "generator" in its name but doesn't burn anything.
 
 ---
 
-## Cleanup
+## What Pollution Does
 
-Pollution decays naturally over time (default 1 unit per second per chunk). To speed recovery:
+Once a chunk reaches **10,000 pollution**:
 
-- **Plant trees** - leaves absorb pollution passively each interval
-- **Build a [[Biofilter]]** - actively removes pollution from a configurable radius while powered
-
-Once a chunk drops back below the threshold, block healing begins and the biome restores to its original state.
+- Every minute, 8 random spots near the surface of the chunk decay one step:
+  - Grass, Mycelium and Podzol → **Dead Grass Block** → **Ruined Dirt** → **Ash Block**
+  - Dirt → Ruined Dirt
+  - Leaves disappear
+  - Flowers wither into Dead Bushes
+  - Grass and ferns die, then disappear
+- The chunk's **biome changes** to a wasteland (Badlands by default).
 
 ---
 
-## Config Reference
+## Cleaning Up
 
-All settings are under `[global_warming]` in `solarpunk-common.toml`.
+Pollution goes down on its own by **1 per second** in every chunk. To speed it up:
 
-| Key | Default | Description |
-|-----|---------|-------------|
-| `enabled` | `false` | Master toggle |
-| `pollution_per_active_source_per_second` | `5` | Fallback rate for tagged blocks with no explicit entry |
-| `per_block_pollution` | *(see above)* | Per-block overrides in `block_id=amount` format |
-| `aeronautics_portable_engine_pollution_per_second` | `15` | Rate for all Aeronautics portable engines |
-| `auto_detect_keywords` | *(see above)* | Keywords matched against block registry paths |
-| `auto_detect_pollution_per_second` | `3` | Rate for auto-detected blocks |
-| `pollution_blacklist` | `create_new_age:generator_coil` | Block IDs that never count as pollution sources |
-| `pollution_radius_blocks` | `64` | Spread radius from each source |
-| `pollution_decay_rate_per_second` | `1` | Passive decay per chunk per second |
-| `leaf_absorption_per_interval` | `1` | Pollution absorbed per leaf block per decay interval |
-| `biofilter_absorption_per_second` | `10` | Pollution removed per second by each Biofilter |
-| `biofilter_radius_blocks` | `32` | Biofilter effective radius |
-| `biome_decay_threshold` | `10000` | Pollution level that triggers biome conversion |
-| `biome_decay_interval_ticks` | `1200` | Ticks between decay/conversion checks (1200 = 1 minute) |
-| `blocks_decayed_per_interval` | `8` | Surface blocks replaced per polluted chunk per interval |
-| `dead_biome` | `minecraft:badlands` | Biome polluted chunks convert to |
+- **Trees:** every leaf block near the surface absorbs a little pollution each minute. Trees slow pollution down until they die off themselves.
+- **[[Biofilter]]:** removes pollution from every chunk around it while it's powered.
+
+When a chunk drops back **below 10,000**, its biome comes back and the dead blocks slowly heal one step at a time (Ash → Ruined Dirt → Dead Grass Block → Grass Block, and dead plants back to grass), until the pollution reaches zero.
+
+---
+
+## Config
+
+Everything is under `[global_warming]` in `solarpunk-common.toml`:
+
+| Setting | Default | What it does |
+|---------|---------|--------------|
+| `enabled` | `false` | Turns the system on |
+| `per_block_pollution` | see the table above | Pollution per second for specific blocks, as `block_id=amount` |
+| `pollution_per_active_source_per_second` | `5` | Rate for blocks in the `#solarpunk:pollution_sources` tag that aren't in the list above |
+| `aeronautics_portable_engine_pollution_per_second` | `15` | Rate for every Create: Aeronautics Portable Engine |
+| `auto_detect_keywords` | see above | Words that mark other mods' blocks as polluters |
+| `auto_detect_pollution_per_second` | `3` | Rate for those blocks |
+| `pollution_blacklist` | `create_new_age:generator_coil` | Blocks that never pollute |
+| `pollution_radius_blocks` | `64` | How far each source's pollution reaches |
+| `pollution_decay_rate_per_second` | `1` | How fast pollution fades on its own |
+| `leaf_absorption_per_interval` | `1` | Pollution each leaf block absorbs per interval |
+| `biofilter_absorption_per_rpm` | `0.625` | Biofilter cleaning per second, per RPM |
+| `biofilter_radius_blocks` | `32` | How far a Biofilter reaches |
+| `biome_decay_threshold` | `10000` | Pollution at which a chunk starts dying |
+| `biome_decay_interval_ticks` | `1200` | How often decay and healing happen (1200 = once a minute) |
+| `blocks_decayed_per_interval` | `8` | How many spots per chunk decay or heal each interval |
+| `dead_biome` | `minecraft:badlands` | The biome dead chunks turn into |
+
+Datapacks can add blocks to the `#solarpunk:pollution_sources` tag.

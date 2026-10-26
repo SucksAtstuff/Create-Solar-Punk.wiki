@@ -1,79 +1,93 @@
 # Progression Guide
 
-## Early Game: First Heat
+A suggested path through the mod. You don't have to follow it in order: the solar, biofuel and geothermal branches are independent, so start with whichever fits your world.
 
-1. Explore **deserts, badlands, or savannas** and dig down to Y=48–90 to find [[Salt]] deposits
-2. Mine salt blocks with any pickaxe
-3. Craft a **[[Solar Heater]]** and place it somewhere with a completely clear sky above it
-4. Right-click a salt item into the heater's input slot
-5. Wait for daytime: the heater melts the salt into Molten Salt over 10 seconds
-6. Use a bucket or pipe to collect the Molten Salt
+The recipes follow Create's own progression: early machines use basic Create parts, and later ones need sheets, sequenced assembly, Mechanical Crafters and Precision Mechanisms.
 
-## Mid Game: Boiler Integration
+## Early Game
 
-7. Craft a **[[Heat Battery]]** and pipe Molten Salt into it
-8. Place the Heat Battery adjacent to a Create boiler: it acts as the heat source automatically
-9. For electricity, place a **[[Brass Solar Panel]]** with full sky access and connect it to your FE network
-10. Set up a water supply piped into the Solar Heater's side: it will auto-produce salt via evaporation (250 mB water every 10 seconds)
-11. Once you have Molten Salt to spare, a **[[Crystallizer]]** turns it (plus a little water) straight back into Salt in bulk - much faster than waiting on evaporation
+### First Power: Solar Panels
 
-## Biofuel Chain
+1. Craft an **[[Andesite Solar Panel]]** (Glass Panes, Iron Sheets, Andesite Alloy, a Shaft) and put it somewhere with open sky. At noon it gives 4,096 SU at 16 RPM.
+2. Add a **[[Kinetic Battery]]** so your machines keep running after sunset. Give it a redstone signal at night to make it discharge.
 
-The biofuel chain is an alternative energy path that doesn't depend on sunlight.
+### Lucky Find: Geothermal
 
-1. Craft **Biomass** from organic matter (leaves, plants, etc.)
-2. Load biomass into a **[[Biomass Gasifier]]** for a quick source of SU
-3. For sustained output, feed biomass and water into a **[[Fermentation Vat]]**: it produces Biofuel per batch
-4. Pipe the Biofuel into a **[[Biofuel Engine]]** to keep machines running through the night and during rain
+Look for puffs of steam and smoke on the ground in **deserts, badlands and savannas**. That's a Geyser Vent. A **[[Geyser Cap]]** on top gives 16,384 SU at 32 RPM, forever, with no fuel.
 
-Build the Fermentation Vat at least a 2×2 footprint and 4 blocks tall - anything smaller won't ferment. Widen it further to process more per batch; stack it taller to hold a bigger reserve.
+### First Heat: Solar Heater
 
-Every fuel item burned in the Gasifier also drops **[[Biochar]]** in its output slot. Mix Biochar with water in a Create basin to make **Fertilizer**, then pipe it into a **[[Kinetic Sprinkler]]** for forced instant crop growth - a good side loop once your farms need to keep up with a growing biomass demand.
+1. Dig for **[[Salt]]** under deserts, badlands and savannas (Y=48 to 90), or pipe Water into a Solar Heater to evaporate it.
+2. Craft a **[[Solar Heater]]**, place it under open sky, and put Salt in it. In sunlight it melts into Molten Salt.
+3. Craft a **[[Heat Battery]]**, put it **under** a Create Fluid Tank boiler instead of a Blaze Burner, and pipe the Molten Salt in.
 
-## Geothermal Power
+### Early Steam
 
-Find a **Geyser Vent** spawning naturally in desert, badlands, or savanna biomes, then place a **[[Geyser Cap]]** on top. It generates rotational force continuously with no fuel or sunlight required - ideal as a base-load power source.
+A **[[Firebox Boiler]]** (iron, a Furnace and a Bucket) burns any furnace fuel to turn Water into Steam. It's weak, but enough to start a small **[[Steam Turbine]]**.
 
-## Late Game: Solar Power Tower
+## Biofuel Branch
 
-The **[[Solar Power Tower]]** is the endgame molten salt generator. It produces far more output than multiple Solar Heaters and scales with how well you build around it.
+This branch doesn't need the sun at all.
 
-1. Build a **3×3 footprint** of Solar Power Tower blocks stacked at least 3 blocks high (use the item while looking at an existing tower's side to auto-fill a column)
-2. Ensure the **top block has clear sky access**
-3. Pipe water into any face of the tower
-4. Place **[[Solar Mirror]]** on the ground around the tower, within its search radius - they link automatically as long as they have open sky and a clear line of sight to the tower
-5. The tower converts water into Molten Salt during daytime only; rain and thunderstorms pause production
+1. Grind leaves, crops, saplings or seeds into **[[Biomass]]** with Crushing Wheels or a Millstone. Leaves through Crushing Wheels work best.
+2. Burn Biomass in a **[[Biomass Gasifier]]** for quick SU. Press Biomass into Pellets for longer burns.
+3. For steady power, build a **[[Fermentation Vat]]** (at least 2×2 and 4 tall, ideally 3×3 and 16 tall), feed it Biomass and Water, and burn the Biofuel in **[[Biofuel Engine]]s**. A max-size vat runs 18 engines.
+4. The Gasifier leaves **[[Biochar]]**. Mix it with Water into Fertilizer and pipe it into a **[[Kinetic Sprinkler]]** for fast-growing crops, which means more Biomass.
 
-**Mirror sweet spot:** for a max-size 3×3×20 tower the optimal count is 128 mirrors, which is also the hard tracking limit - build toward that and you can't over-mirror at max size. Smaller towers have a smaller search radius and a lower optimal count; see [[Solar Power Tower]] for the exact numbers.
+## Mid Game
 
-**Water demand:** a full 3×3 tower uses 9 mB of water per mB of salt produced - plan a dedicated water supply.
+### Electricity
 
-### Scaling Checklist
+Make **Photovoltaic Cells** by sequenced assembly and craft a **[[Brass Solar Panel]]** in a Mechanical Crafter for Forge Energy (FE).
 
-- Run **multiple Solar Heaters** in parallel for mid-game throughput while building the tower
-- Use **[[Andesite Solar Panel]]** to supplement your kinetic network with free rotational power during the day
-- Chain **[[Kinetic Battery]]** to buffer rotational energy through the night and during rain
-- Build a tall **[[Fermentation Vat]]** to accumulate large biofuel reserves for overnight operation
+### Solar Power Tower
 
-## Endgame: Steam Turbine
+The **[[Solar Power Tower]]** is the big solar upgrade.
 
-The **[[Steam Turbine]]** converts Steam into rotational force at a scale nothing else in the mod matches. Get Steam flowing to it one of two ways:
+1. Build at least a **3×3 tower, 3 tall**. Taller is much better: a 20-tall tower makes far more than a 10-tall one.
+2. Pipe in **lots of Water**. A 3×3 tower uses 9 mB of Water per mB it makes.
+3. Place **[[Solar Mirror]]s** on the ground around it, with open sky and a clear view of the tower. A tower 10+ tall wants 128 mirrors.
+4. Choose a mode with a Wrench:
+   - **Molten Salt** for a bank of [[Heat Battery]]s under Create boilers. A max-size tower keeps a full 9-battery boiler Superheated around the clock.
+   - **Steam** for a [[Steam Turbine]]. A max-size tower runs one full-size turbine.
 
-- **Early bootstrap:** craft a **[[Firebox Boiler]]** (iron, a furnace, a bucket) and feed it any furnace fuel plus piped-in water - weak per block, but enough to get a small turbine running before you've built a full tower
-- **Full scale:** right-click an existing **[[Solar Power Tower]]** with a wrench to switch it into **Steam mode**. It then produces Steam directly from sunlight with no water needed at all
+### Steam Turbine
 
-Build a 7×7 shell of **Turbine Casing** around a column of **Turbine Rotors**, fill each interior layer with **Turbine Blades** in a plus pattern, then pipe steam in from any side face. Brass Blades reach full efficiency with just one per arm; Andesite Blades are cheaper but waste more steam. The turbine can be built standing up or lying on its side, so it fits whatever space you have.
+Build a **[[Steam Turbine]]**: a 7×7 Casing tube with a floor, up to 20 blade layers, and a cap. One **Brass Blade** on each of the four arms of every layer gives 100% efficiency. A full-size turbine gives **344,064 SU**. Remember to pipe its Water out.
 
-## True Endgame: Fusion Reactor
+### More Salt
 
-The **[[Fusion Reactor]]** dwarfs a Steam Turbine's output, but needs its own supply chain first:
+A **[[Crystallizer]]** turns Molten Salt and Water back into Salt quickly, day or night.
 
-1. Mine **[[Lithium and Beryllium]]** (any Overworld biome, Y=-32 to 32) or Mix Salt with Water over a superheated Blaze Burner for Lithium Dust directly
-2. Smelt Lithium (and any bonus Beryllium Dust that comes along with it) into Ingots
-3. Set up a second Mixer to turn Water and a Copper Ingot into **Deuterium** over a heated Blaze Burner
-4. Craft a Fusion Reactor Core, then build the fixed 210-block Casing shell and 42-module Blanket band around it
-5. Pipe Deuterium and feed Lithium Dust into the Core, and place a lever anywhere on the outer shell to throttle it up
+## Late Game
 
-Mix Lithium Breeder and Beryllium Reflector modules in the Blanket band to land wherever you want between steady/efficient and hot/high-output - see [[Fusion Reactor]] for the exact numbers.
+### Metals
 
-Check the **[[Achievements]]** tab for a guided checklist through the whole mod, from your first Salt to a running Steam Turbine and, eventually, a Fusion Reactor.
+1. Mine **Lithium Ore** anywhere in the Overworld between Y=-32 and Y=32, or mix Salt with Water over a superheated Blaze Burner for Lithium Dust directly.
+2. Crush Raw Lithium for Lithium Dust and a chance of **Beryllium Dust**. Smelt both into ingots.
+3. Mix Water with a Copper Ingot over a heated Blaze Burner for **Deuterium**. The ingot isn't used up.
+
+See [[Lithium and Beryllium]].
+
+### Fusion Reactor
+
+1. Craft a **Fusion Reactor Core**, 186 **Casing** and 42 **Blanket Modules**.
+2. Build the sphere around the Core (it's a WorldEdit `//hsphere` of radius 4, with three rings of modules inside). The Ponder scene shows the shape.
+3. Pipe in Deuterium, insert Lithium Dust, and put a **redstone signal** on the shell to start it.
+4. Pipe the Steam into a bank of [[Steam Turbine]]s: one reactor runs 3 to 8 of them, depending on your Lithium and Beryllium mix.
+
+See [[Fusion Reactor]].
+
+### Particle Accelerator
+
+Build a **[[Particle Accelerator]]** ring for the materials you can't get otherwise:
+
+- **Tritium Capsules**, the best fuel for the Fusion Reactor (ring diameter 9+)
+- **Diamonds** from Biochar and **Echo Shards** from Sculk (diameter 15+)
+- **Netherite Scrap** (diameter 21+)
+
+## Optional: Global Warming
+
+If your world has [[Global Warming]] turned on, every furnace, Blaze Burner, steam engine and fuel-burning machine pollutes the land around it. Plant trees and build **[[Biofilter]]s** to clean up, and lean on solar, geothermal and fusion power, which don't pollute.
+
+Check the **[[Achievements]]** tab for a checklist of milestones along the way.

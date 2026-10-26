@@ -1,30 +1,36 @@
 # Firebox Boiler
 
-The Firebox Boiler is a cheap, early-game source of **Steam**. Unlike the [[Solar Power Tower]], it needs no Salt, no sunlight, and no multiblock - just fuel and water.
+The Firebox Boiler is a cheap, early source of **Steam**. It needs no Salt, no sunlight and no multiblock: just fuel and Water. Use it to get a [[Steam Turbine]] running before you've built a [[Solar Power Tower]].
 
 ## Crafting
 
-| Recipe | Result |
-|--------|--------|
-| 7 Iron Ingot (frame) + 1 Furnace (middle row, center) + 1 Bucket (bottom row, center) | 1 Firebox Boiler |
+| Row | Items |
+|-----|-------|
+| Top | Iron Ingot ×3 |
+| Middle | Iron Ingot, Furnace, Iron Ingot |
+| Bottom | Iron Ingot, Bucket, Iron Ingot |
 
-## Usage
+## Using It
 
-Feed it any item that works as furnace fuel - coal, charcoal, logs, planks, lava buckets, Biochar, and so on. Pipe water into any face. While lit, it converts water into Steam at a fixed rate, drawing from the fuel item's normal burn time.
+1. Put in **any furnace fuel**: coal, charcoal, logs, planks, Lava Buckets, and so on. Lava Buckets give their empty bucket back.
+2. Pipe **Water** into any side.
+3. Pipe **Steam** out of any side.
 
-The boiler only lights a new piece of fuel once it actually has water to boil and room in its Steam tank - it won't waste fuel sitting idle.
+It only lights a new piece of fuel when it has Water to boil and room for the Steam, so it never wastes fuel.
 
 | Stat | Value |
 |------|-------|
-| Steam output | 2 mB/tick while lit |
-| Water consumption | 2 mB/tick while lit (1:1 with Steam) |
+| Steam made | 2 mB per tick while lit |
+| Water used | 2 mB per tick (1 Water per Steam) |
 | Water tank | 4,000 mB |
 | Steam tank | 4,000 mB |
 
-## Fluid I/O
+Fuel lasts as long as it would in a furnace. Hoppers and funnels can't pull the fuel back out.
 
-Water fills in through any face; Steam drains from any face. There is no blocked face like the Solar Heater - the boiler doesn't need sky access.
+## How It Compares
 
-## Role
+The boiler is weak on purpose. A max-size [[Steam Turbine]] uses 21 mB of Steam per tick, more than ten boilers' worth. A row of boilers with a steady fuel supply can still run a small turbine, which is what it's meant for.
 
-The boiler is deliberately weak per block - a maxed-out Solar Power Tower in Steam mode produces 21 mB/t, far more than a single Firebox Boiler's 2 mB/t. It's meant to bootstrap a [[Steam Turbine]] early, before you've built up to a full Solar Power Tower, not to replace the tower at scale. A wall of several boilers with a steady fuel supply can still get a turbine spinning.
+## Pollution
+
+With [[Global Warming]] turned on, a lit Firebox Boiler pollutes the area around it.

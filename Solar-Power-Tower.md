@@ -1,105 +1,116 @@
 # Solar Power Tower
 
-The Solar Power Tower is a large multiblock structure that concentrates reflected sunlight to produce [[Molten Salt|Salt]] or **Steam** at scale. It is the high-throughput successor to the [[Solar Heater]] and rewards a well-built field of [[Solar Mirror]] around it.
-
-## Mode Toggle
-
-Right-click the tower with a Create **Wrench** to switch between **Molten Salt mode** and **Steam mode**. Switching clears whatever fluid is currently stored, so you cannot accumulate both at once - pick one output and commit to it.
-
-- **Molten Salt mode**: converts piped-in water into Molten Salt, for use with a [[Heat Battery]] and Create boiler
-- **Steam mode**: produces Steam directly from sunlight with **no water input at all**, ready to pipe straight into a [[Steam Turbine]]. This makes the tower a self-contained solar-to-power chain without needing a Heat Battery or boiler.
-
-## Building the Tower
-
-Place Solar Power Tower blocks in a square footprint (1×1, 2×2, or 3×3) and stack them vertically. Use the **Solar Power Tower item** while looking at the side of an existing tower block to auto-fill an entire vertical column in one click, the same way fluid tanks and the Fermentation Vat work.
-
-| Footprint | Max height |
-|-----------|-----------|
-| 1×1       | 5 blocks  |
-| 2×2       | 10 blocks |
-| 3×3       | 20 blocks |
-
-> **Minimum size:** the tower requires at least a **3×3 footprint and 3 blocks of height** to produce anything. Smaller towers are structurally valid but inactive.
-
-![Minimum-size Solar Power Tower](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/minimum_solar_power_tower.png)
+The Solar Power Tower is a large multiblock that collects sunlight reflected by a field of [[Solar Mirror]]s and turns Water into **Molten Salt** or **Steam** at a scale no [[Solar Heater]] can match.
 
 ![Max-size Solar Power Tower](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/max_solar_power_tower.png)
 
-## Requirements
+## Crafting
 
-- Clear sky above the **top block** of the tower
-- Daytime (before 12,000 ticks)
-- No rain or thunderstorm
-- Water supply piped into any face (**Molten Salt mode only** - Steam mode needs no water)
-- A field of linked [[Solar Mirror]] nearby for anything beyond baseline output
+Made in a **Mechanical Crafter**, and gives **2 blocks** per craft:
+
+| Row | Items |
+|-----|-------|
+| Top | Block of Quartz, Iron Sheet, Block of Quartz |
+| Middle | Iron Sheet, Precision Mechanism, Iron Sheet |
+| Bottom | Block of Quartz, Iron Sheet, Block of Quartz |
+
+## Building the Tower
+
+Tower blocks join up like Create's Fluid Tanks: place them in a square and stack them up. When you place a tower block onto an existing tower, it fills in the **whole layer** at once if you have enough blocks in your inventory.
+
+| Footprint | Max height |
+|-----------|------------|
+| 1×1 | 5 |
+| 2×2 | 10 |
+| 3×3 | 20 |
+
+**Minimum working size:** a **3×3 footprint, at least 3 blocks tall**. Smaller towers can be built but don't produce anything. (Modpacks can lower this in the config under `multiblocks`.)
+
+![Minimum-size Solar Power Tower](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/minimum_solar_power_tower.png)
+
+## When It Works
+
+- The **top of the tower** needs an open view of the sky.
+- It only works during the **day**.
+- **Rain and thunderstorms stop it.**
+- It needs **Water** piped in, in both modes.
+
+## Modes
+
+Right-click the tower with a **Wrench** to switch between the two modes. Switching **empties the output tank**, so pick one and stick with it.
+
+| Mode | Makes | Use it for |
+|------|-------|------------|
+| Molten Salt | Molten Salt | [[Heat Battery]] banks under Create boilers |
+| Steam | Steam | [[Steam Turbine]]s |
 
 ## Solar Mirrors
 
-[[Solar Mirror]] are freestanding - place them on the ground anywhere within the tower's search radius, not against its walls. A mirror links automatically if it has open sky above it and a clear line of sight to the tower; once linked, it continuously tracks the sun and reflects it toward the tower.
+The tower needs [[Solar Mirror]]s around it to produce anything. Place them on the ground nearby; each one links on its own if it has open sky above it and a clear line of sight to the tower. The tower looks for new mirrors every 2 seconds.
 
-The tower scans for mirrors every 2 seconds. The search radius is a circle centered on the tower:
+### Search Radius
 
-```
-radius = min(4 + height × 2, 24)
-```
-
-| Height | Search radius |
-|--------|---------------|
-| 5      | 14 blocks     |
-| 10+    | 24 blocks (hard cap) |
-
-A tower will never track more than **128 mirrors** at once, regardless of size (configurable).
-
-### Efficiency Curve
-
-Mirror efficiency follows a **triangle curve**:
-
-- **0 mirrors → 0% efficiency**
-- **Optimal count → 100% efficiency**
-- **2× optimal → 0% efficiency** (over-mirroring shuts production down)
-
-| Footprint | Search radius | Optimal mirrors |
-|-----------|----------------|-----------------|
-| 1×1 (h=5) | 14 blocks      | 75              |
-| 2×2 (h=10)| 24 blocks      | 128             |
-| 3×3 (h=20)| 24 blocks      | 128             |
-
-Optimal mirror count scales linearly with how close the tower's search radius is to the 24-block cap, up to the 128-mirror tracking limit. Any tower with height 10+ already sits at the radius cap, so 2×2 and 3×3 towers share the same optimal count - and since 128 is also the hard tracking limit, over-mirroring isn't actually reachable at that size.
-
-## Production
-
-Both modes scale off the same base rate, which depends on footprint area and tower height:
+Taller towers reach mirrors further away:
 
 ```
-baseRate = width² × (height / maxHeight)^1.5 × mirrorEfficiency
+radius = 4 + 2 × height   (max 24 blocks)
 ```
 
-Each mode applies its own multiplier on top of that base rate:
+Any tower 10 or more blocks tall reaches the full 24 blocks. A tower tracks at most **128 mirrors**.
 
-- **Molten Salt mode**: `baseRate × 0.4`
-- **Steam mode**: `baseRate × 7/3`
+### Mirror Efficiency
 
-At full size and 100% mirror efficiency:
+Each tower has an **ideal number of mirrors**, which grows with its search radius. At 24 blocks it's 128.
 
-| Footprint | Height | Salt out    | Water in (salt mode) | Steam out    |
-|-----------|--------|-------------|-----------------------|--------------|
-| 3×3       | 20     | 3.6 mB/tick | 32.4 mB/tick          | 21 mB/tick   |
-| 2×2       | 10     | 1.6 mB/tick | 6.4 mB/tick           | 9.3 mB/tick  |
-| 1×1       | 5      | 0.4 mB/tick | 0.4 mB/tick           | 2.3 mB/tick  |
+- **Fewer mirrors than ideal:** efficiency rises evenly from 0% to 100%.
+- **The ideal number:** 100%.
+- **More than ideal:** efficiency drops again, reaching 0% at twice the ideal number.
 
-Water consumption in Salt mode scales with **width²** - a 3×3 tower uses 9 mB of water per mB of salt produced. Plan your water infrastructure accordingly. Steam mode consumes no water at all.
+| Tower height | Search radius | Ideal mirrors |
+|--------------|---------------|---------------|
+| 3 | 10 blocks | 53 |
+| 5 | 14 blocks | 75 |
+| 7 | 18 blocks | 96 |
+| 10+ | 24 blocks | 128 |
 
-A max-size 3×3 tower in Steam mode produces enough Steam to run one fully built [[Steam Turbine]] at full efficiency; in Molten Salt mode it produces enough Molten Salt to keep 9 [[Heat Batteries|Heat Battery]] (one per base block) superheated continuously.
+For any tower 10+ tall, the 128-mirror tracking limit is the same as the ideal count, so you can't add too many.
 
-## Fluid I/O
+## Output
 
-In Molten Salt mode, water fills in through any face and Molten Salt drains from any face. In Steam mode, only Steam drains - there's no water input to worry about. Both tanks scale with total block count (8,000 mB per block).
+Output depends on the footprint, how close the tower is to its max height, and mirror efficiency. Height matters more than you'd expect: a tall tower makes far more than a short one with the same footprint.
 
-## Visual Feedback
+```
+base = width² × (height / max height)^1.5 × mirror efficiency
+Molten Salt = base × 2       Steam = base × 7/3      (mB per tick)
+```
 
-The tower's side displays a **water gauge** (needle driven by water tank fill level). The block texture changes between inactive, active (sun only), and active-with-mirrors states.
+**Water use:** every mB of Molten Salt or Steam costs **width² mB of Water**, so a 3×3 tower uses 9 mB of Water per mB it makes.
 
-## Wrench Behaviour
+| Tower | Molten Salt | Steam | Water used (Salt / Steam mode) |
+|-------|-------------|-------|--------------------------------|
+| 3×3, 3 tall | 1.0 mB/t | 1.2 mB/t | 9 / 11 mB/t |
+| 3×3, 10 tall | 6.4 mB/t | 7.4 mB/t | 57 / 67 mB/t |
+| 3×3, 20 tall | **18 mB/t** | **21 mB/t** | 162 / 189 mB/t |
 
-- **Right-click** (no sneak) with a Create wrench to toggle between Molten Salt mode and Steam mode. This clears whatever fluid is currently stored.
-- **Sneak + right-click** to break the tower and collect all blocks.
+(All with 100% mirror efficiency in clear daylight.)
+
+A max-size tower:
+- in **Steam mode**, runs one full-size [[Steam Turbine]] exactly.
+- in **Molten Salt mode**, keeps 9 [[Heat Battery]]s (one full-size boiler) Superheated through the night, as long as you have tank space to store the extra made by day.
+
+Plan your water supply early: a max-size tower drinks a lot of it.
+
+## Pipes
+
+Pipe Water into any side of the tower, and take Molten Salt or Steam out of any side. Every tower block holds 8,000 mB of Water and 8,000 mB of output.
+
+## Info
+
+- A gauge on the side shows the water level.
+- The texture changes when it's running, and again when mirrors are linked.
+- Goggles show the mirror count, efficiency, output rate and tanks.
+- It works as a [[Display Link|Display Links]] source: mirror efficiency, mirror count and output rate.
+
+## Seasons and Space
+
+With [[Serene Seasons|Compatibility]], output changes with the season. In space with [[Create: Cosmonautics|Compatibility]], the tower follows the real sun and never gets rained on.

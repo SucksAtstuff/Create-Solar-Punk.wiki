@@ -1,29 +1,27 @@
 **Create: Solarpunk**
 
 - [[Home]]
+- [[Progression Guide]]
+
+**Solar Panels**
+- [[Andesite Solar Panel]]
+- [[Kinetic Battery]]
+- [[Brass Solar Panel]]
 
 **Solar Heat**
 - [[Salt]]
 - [[Solar Heater]]
+- [[Heat Battery]]
 - [[Solar Power Tower]]
 - [[Solar Mirror]]
-- [[Heat Battery]]
 - [[Crystallizer]]
 
 **Steam**
-- [[Steam Turbine]]
 - [[Firebox Boiler]]
-
-**Endgame**
-- [[Fusion Reactor]]
-- [[Lithium and Beryllium]]
-
-**Electricity**
-- [[Andesite Solar Panel]]
-- [[Brass Solar Panel]]
-- [[Kinetic Battery]]
+- [[Steam Turbine]]
 
 **Biofuel**
+- [[Biomass]]
 - [[Biomass Gasifier]]
 - [[Fermentation Vat]]
 - [[Biofuel Engine]]
@@ -33,10 +31,16 @@
 **Geothermal**
 - [[Geyser Cap]]
 
+**Endgame**
+- [[Lithium and Beryllium]]
+- [[Fusion Reactor]]
+- [[Particle Accelerator]]
+
 **Global Warming**
 - [[Global Warming]]
 - [[Biofilter]]
 
-**Guides**
-- [[Progression Guide]]
+**More**
 - [[Achievements]]
+- [[Display Links]]
+- [[Compatibility]]

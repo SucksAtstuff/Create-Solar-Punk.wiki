@@ -1,67 +1,119 @@
 # Fusion Reactor
 
-The Fusion Reactor is the mod's endgame capstone: a fixed-size spherical multiblock that converts **Deuterium** and **Lithium Dust** directly into a huge amount of **Steam** - far more than any single [[Steam Turbine]] can use on its own, so it's meant to feed a whole bank of them. Building one and bringing it online earns the "A Star in a Bottle" advancement.
+The Fusion Reactor is the mod's endgame power source. It fuses **Deuterium** with **Lithium Dust** or **Tritium Capsules** into enormous amounts of **Steam**: enough to run three to eight full-size [[Steam Turbine]]s from one reactor.
 
-## Structure
+![Fusion Reactor](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/nuclear_fusion_reactor.png)
 
-Unlike the Steam Turbine, the reactor doesn't scale up or down - it's always the same one size, built around a **Fusion Reactor Core** placed at the center:
+## Parts
 
-| Layer | Distance from Core | Shape | Blocks required |
-|-------|--------------------|-------|------------------|
-| Casing shell | 4 | full sphere | 210 |
-| Blanket band | 3 | three great-circle rings only | 42 |
+| Part | Recipe |
+|------|--------|
+| **Fusion Reactor Core** | Mechanical Crafting, see below |
+| **Fusion Reactor Casing** | Use a Netherite Ingot on a Block of Copper (by hand or with a Deployer) |
+| **Fusion Reactor Casing Glass** | Use Glass on a Fusion Reactor Casing. Works exactly like Casing |
+| **Lithium Breeder Module** | Mechanical Crafting: 8 Lithium Ingots around a Fluid Tank, makes 2 |
+| **Beryllium Reflector Module** | Mechanical Crafting: 8 Beryllium Ingots around a Copper Sheet, makes 2 |
 
-- **Casing shell**: fill every position on the outer shell with **Fusion Reactor Casing** (or **Fusion Reactor Casing Glass** for a see-through wall - it counts the same as regular Casing)
-- **Blanket band**: fill every position on the three ring bands one layer in with **Lithium Breeder Module** and/or **Beryllium Reflector Module**, in whatever mix you want
+**Core** (Mechanical Crafting, 5 wide and 3 tall):
 
-Everything strictly inside the blanket band is left hollow - that's deliberate, it's what keeps the Core's floating-ring effect visible from outside once the reactor is formed. The Core itself visually disappears once the structure is complete; what's left floating at the center is glowing rings and crackling energy.
+| | | | | |
+|---|---|---|---|---|
+| Precision Mechanism | Lithium Ingot | Beryllium Ingot | Lithium Ingot | Precision Mechanism |
+| Lithium Ingot | Beryllium Ingot | Netherite Ingot | Beryllium Ingot | Lithium Ingot |
+| Precision Mechanism | Lithium Ingot | Beryllium Ingot | Lithium Ingot | Precision Mechanism |
 
-The reactor rescans its structure every 2 seconds. As soon as the shell is fully sealed and the band is fully filled with some mix of the two module types, it lights up.
+See [[Lithium and Beryllium]] for the metals and Deuterium.
 
-## Crafting
+## Building It
 
-| Block | Recipe |
-|-------|--------|
-| Fusion Reactor Core | 3×3 shaped: Lithium Ingot / Beryllium Ingot / Lithium Ingot (top and bottom rows alternating), Netherite Ingot center |
-| Fusion Reactor Casing | Apply a Netherite Ingot to a Copper Block (right-click, or a Deployer) |
-| Fusion Reactor Casing Glass | Apply Glass to a Fusion Reactor Casing |
-| Lithium Breeder Module | Mechanical Crafting: 6 Lithium Ingot → 2 modules |
-| Beryllium Reflector Module | Mechanical Crafting: 6 Beryllium Ingot → 2 modules |
+The reactor is always the same size: a sphere built around the Core.
 
-See [[Lithium and Beryllium]] for where the ingots come from.
+![Fusion Reactor Core](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/nuclear_fusion_core.png)
 
-## Blanket Ratio
+| Layer | Distance from the Core | Shape | Blocks |
+|-------|------------------------|-------|--------|
+| **Casing shell** | 4 | Hollow sphere | 186 Casing |
+| **Blanket** | 3 | Three rings around the Core | 42 modules |
 
-The mix of Lithium Breeder Modules to Beryllium Reflector Modules in the band is the reactor's main tuning knob, interpolating smoothly between two extremes:
+- **Casing shell:** a hollow sphere of radius 4 around the Core. It's the same shape as WorldEdit's `//hsphere` with radius 4, or an online sphere generator, so you can copy it from either. Casing and Casing Glass can be mixed freely.
+- **Blanket:** three flat rings at radius 3, one in each direction (like the lines of a gyroscope). Fill them with Lithium Breeder and Beryllium Reflector Modules in any mix.
 
-| Blanket | Steam output (42 modules) | Fuel cost per mB Steam | Breeding efficiency |
-|---------|----------------------------|--------------------------|-----------------------|
-| 100% Lithium | ~67 mB/t | 1 mB Deuterium + 1 mB Lithium-equivalent | 100% |
-| 100% Beryllium | ~168 mB/t | 2 mB Deuterium + 4 mB Lithium-equivalent | 50% |
+![Fusion Reactor cutaway, with Lithium Breeder Modules on the left and Beryllium Reflector Modules on the right](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/fusion_reactor_cutaway.png)
 
-- **More Lithium** breeds Tritium more efficiently for a lower, steadier Steam output and less fuel burned per mB produced
-- **More Beryllium** burns fuel faster for a much higher raw Steam output, at a worse fuel-to-steam ratio
+*Half the shell removed to show the Blanket: Lithium Breeder Modules (green) on one side, Beryllium Reflector Modules (grey) on the other, with the Core in the middle.*
 
-Everything between the two extremes scales linearly with the Lithium:Beryllium ratio - there's no reason to build an all-or-nothing blanket, mix modules to land wherever on that curve suits your fuel supply.
+The easiest way to get it right is to watch the reactor's **Ponder scene**, or to look at it with goggles: they tell you whether it's complete.
+
+The reactor checks its structure every 2 seconds. When it's complete, the Core hides and glowing rings appear in its place.
+
+## Blanket Mix
+
+The mix of modules in the Blanket decides how the reactor runs:
+
+- **More Lithium Breeder Modules:** less Steam, but much less fuel per mB of Steam.
+- **More Beryllium Reflector Modules:** much more Steam, but it burns fuel far faster.
+
+Everything in between scales smoothly.
+
+| Blanket | Steam | Deuterium used | Lithium Dust used | Full-size turbines it runs |
+|---------|-------|----------------|-------------------|----------------------------|
+| All Lithium | 67 mB/t | 67 mB/t | about 5 per second | 3 |
+| Half and half | 118 mB/t | 202 mB/t | about 22 per second | 5 to 6 |
+| All Beryllium | 168 mB/t | 336 mB/t | about 54 per second | 8 |
+
+(At full throttle.)
 
 ## Fuel
 
-- **Deuterium** - a fluid, piped into any face of the shell. Made by Mixing Water with an overheated Copper Ingot (250 mB Deuterium per 1000 mB Water, Copper Ingot returned unconsumed)
-- **Lithium Dust** - an item, inserted into the reactor's single input slot. See [[Lithium and Beryllium]] for how to get it
+### Deuterium
 
-The reactor draws whichever fuel is scarcer - if you run out of one, output throttles down rather than wasting the other.
+A fluid. Pipe it into **any Casing block**. The reactor holds 8,000 mB.
 
-## Throttling
+### Lithium Dust or Tritium Capsules
 
-The Core sits buried at the exact center, sealed off once the reactor is built, so there's no way to reach it directly. Instead, a **redstone signal anywhere on the exterior Casing shell** throttles the whole reactor: no signal at all means it idles and pulls no fuel, while a lever or comparator at full strength (15) means full throttle. Anything in between scales output linearly.
+Insert them into **any Casing block** with a funnel, hopper or chute. The reactor always uses **Tritium Capsules first**, then falls back to Lithium Dust.
 
-## Fluid I/O
+**Tritium Capsules** are made in a [[Particle Accelerator]] and are much better fuel:
 
-| Tank | Capacity | Fill | Drain |
-|------|----------|------|-------|
-| Deuterium | 8,000 mB | any shell face | - |
-| Steam | 16,000 mB | - | any shell face |
+- One capsule is worth 128 Lithium Dust, and it's made from only 32.
+- Lithium gets wasteful as you add Beryllium Modules; Tritium doesn't, so it matters most in a Beryllium-heavy reactor.
+- At full throttle, one capsule lasts about 24 seconds with an all-Lithium Blanket and about 5 seconds with an all-Beryllium one.
 
-## Goggles
+A burnt capsule comes back as an **Empty Fuel Capsule**. Take the empties out with a funnel or hopper and refill them in the accelerator.
 
-Right-click any Casing block with Engineer's Goggles to see the linked Core's status: formed/incomplete, current Lithium/Beryllium module count, Steam output, Deuterium/Lithium fuel draw, and breeding efficiency - all live, not theoretical maximums, so a stalled or unthrottled reactor honestly reads as producing nothing.
+### Breeding Tritium
+
+While the reactor burns Lithium Dust, its **Lithium Breeder Modules** slowly refill Empty Fuel Capsules left inside it. With an all-Lithium Blanket at full throttle that's about one capsule every 20 minutes. Take the full capsules out with a funnel or hopper. It's a slow bonus, not a replacement for the accelerator.
+
+### Making Empty Fuel Capsules
+
+Crafting: Iron Sheet, Glass Pane, Iron Sheet in a column makes 4.
+
+## Throttle
+
+The Core is sealed inside, so you control the reactor with **redstone on the outside**. The strongest redstone signal on any Casing block sets the throttle:
+
+- **No signal:** the reactor idles and uses no fuel.
+- **Signal 15:** full power.
+- **Anything in between:** that fraction of full power.
+
+A lever is enough for on/off. A comparator or analog lever gives finer control.
+
+## Pipes and Tanks
+
+Connect to **any Casing block**.
+
+| Tank | Size | |
+|------|------|---|
+| Deuterium | 8,000 mB | in |
+| Steam | 16,000 mB | out |
+
+If the Steam tank fills up, the reactor stops until you pipe some out.
+
+## Info
+
+- Goggles on any Casing block show whether it's complete, the module counts, Steam output, fuel use and breeding efficiency. They show what it's actually doing, so a stalled reactor reads 0.
+- It works as a [[Display Link|Display Links]] source from any Casing block: status (including why it stopped), Steam output, throttle, Deuterium, Steam tank, Lithium supply and Tritium supply.
+- It hums while running, with its own startup and shutdown sounds.
+- Breaking the Core drops everything inside it.
+- Bringing one online earns the "A Star in a Bottle" advancement.

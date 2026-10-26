@@ -1,34 +1,40 @@
 # Kinetic Sprinkler
 
-The Kinetic Sprinkler hydrates farmland and accelerates crop growth in an area beneath it. Pipe in **Water** for passive hydration and growth ticks, or **[[Fertilizer|Biochar]]** for forced instant growth every cycle.
+The Kinetic Sprinkler waters farmland and speeds up crops below it. With Water it waters fields and gives crops extra growth; with [[Fertilizer|Biochar]] it applies bone meal to everything in range every second.
 
 ## Crafting
 
-| Recipe | Result |
-|--------|--------|
-| 4 Copper Ingot (top and middle corners) + 1 Andesite Alloy (middle center) + 1 Shaft (bottom center) | 1 Kinetic Sprinkler |
+| Row | Items |
+|-----|-------|
+| Top | Copper Ingot, (empty), Copper Ingot |
+| Middle | Copper Ingot, Andesite Alloy, Copper Ingot |
+| Bottom | (empty), Shaft, (empty) |
 
-## Usage
+## Using It
 
-Place the sprinkler with a shaft connected on top and fluid piped into any face. Every second it fires, it:
+Place the sprinkler **above** your crops and pipe Water or Fertilizer into it. It doesn't need rotational power; it runs whenever it holds fluid.
 
-- Scans a **5×5 area** centered on itself (2-block radius)
-- For each column, checks down to 5 blocks below the sprinkler for the first farmland or bonemealable block
-- **Farmland**: sets its moisture to maximum
-- **Bonemealable blocks** (crops, saplings, etc.): with plain Water, ticks them randomly like natural crop growth; with **Fertilizer** loaded, forces an immediate growth stage every cycle
-- Consumes 100 mB of whichever fluid it holds per cycle
+Once a second, it uses **100 mB** of fluid and goes over a **5×5 area** centered on itself, looking up to **5 blocks down** in each column:
+
+- **Farmland** gets fully watered.
+- **Crops, saplings and other plants that take bone meal:**
+  - with **Water**, they get an extra random growth tick, like a free chance to grow;
+  - with **Fertilizer**, they get bone meal, so they grow every second.
 
 | Stat | Value |
 |------|-------|
-| Range | 5×5 (2-block radius) |
-| Scan depth | 5 blocks below the sprinkler |
-| Fluid tank | 4,000 mB |
-| Fluid consumption | 100 mB per cycle (1 cycle/second) |
+| Area | 5×5 |
+| Reach below | 5 blocks |
+| Fluid use | 100 mB per second |
+| Tank | 4,000 mB |
 
-![Kinetic Sprinkler running on water](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/sprinkler_water.png)
-
-## Fertilizer Mode
-
-Loading **[[Fertilizer|Biochar]]** instead of Water switches the sprinkler to forced-growth mode: every valid crop in range advances a growth stage every cycle, instead of just getting a random growth chance. This is much faster than plain water but consumes Fertilizer, which has to be made from [[Biochar]].
+![Kinetic Sprinkler running on Water](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/sprinkler_water.png)
 
 ![Kinetic Sprinkler running on Fertilizer](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/sprinkler_fertiziler.png)
+
+Water particles show it's running on Water; green sparkles mean Fertilizer.
+
+## Tips
+
+- A sprinkler on Fertilizer is a great way to grow crops for [[Biomass]].
+- The area and fluid use can be changed in the config under `machines.kinetic_sprinkler`.
