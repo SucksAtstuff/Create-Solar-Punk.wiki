@@ -4,11 +4,7 @@ The Firebox Boiler is a cheap, early source of **Steam**. It needs no Salt, no s
 
 ## Crafting
 
-| Row | Items |
-|-----|-------|
-| Top | Iron Ingot ×3 |
-| Middle | Iron Ingot, Furnace, Iron Ingot |
-| Bottom | Iron Ingot, Bucket, Iron Ingot |
+![Firebox Boiler recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/firebox_boiler.png)
 
 ## Using It
 

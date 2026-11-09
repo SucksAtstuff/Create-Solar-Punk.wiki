@@ -14,13 +14,13 @@ The Fusion Reactor is the mod's endgame power source. It fuses **Deuterium** wit
 | **Lithium Breeder Module** | Mechanical Crafting: 8 Lithium Ingots around a Fluid Tank, makes 2 |
 | **Beryllium Reflector Module** | Mechanical Crafting: 8 Beryllium Ingots around a Copper Sheet, makes 2 |
 
+![Fusion Reactor Casing](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/fusion_reactor_casing.png) ![Fusion Reactor Casing Glass](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/fusion_reactor_glass_casing.png)
+
+![Lithium Breeder Module recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/lithium_breeder_module.png) ![Beryllium Reflector Module recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/beryllium_reflector_module.png)
+
 **Core** (Mechanical Crafting, 5 wide and 3 tall):
 
-| | | | | |
-|---|---|---|---|---|
-| Precision Mechanism | Lithium Ingot | Beryllium Ingot | Lithium Ingot | Precision Mechanism |
-| Lithium Ingot | Beryllium Ingot | Netherite Ingot | Beryllium Ingot | Lithium Ingot |
-| Precision Mechanism | Lithium Ingot | Beryllium Ingot | Lithium Ingot | Precision Mechanism |
+![Fusion Reactor Core recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/fusion_reactor_core.png)
 
 See [[Lithium and Beryllium]] for the metals and Deuterium.
 
@@ -88,6 +88,8 @@ While the reactor burns Lithium Dust, its **Lithium Breeder Modules** slowly ref
 ### Making Empty Fuel Capsules
 
 Crafting: Iron Sheet, Glass Pane, Iron Sheet in a column makes 4.
+
+![Empty Fuel Capsule recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/empty_fuel_capsule.png)
 
 ## Throttle
 

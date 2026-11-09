@@ -6,15 +6,21 @@ The Geyser Cap sits on a natural **Geyser Vent** and turns its heat into **rotat
 
 ## Crafting
 
-| Row | Items |
-|-----|-------|
-| Top | Polished Rose Quartz, Andesite Alloy, Polished Rose Quartz |
-| Middle | Shaft, Andesite Casing, Shaft |
-| Bottom | Andesite Alloy, Chute, Andesite Alloy |
+![Geyser Cap recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/geyser_cap.png)
 
 ## Finding a Geyser Vent
 
 Geyser Vents generate on the surface in **deserts, badlands and savannas**. Look for puffs of steam and smoke coming out of the ground. Modpacks can change which biomes have them in the config (`world_gen.geyser_biomes`).
+
+## Eruptions
+
+An **uncapped** Geyser Vent erupts every **2 to 5 minutes**. It rumbles for a few seconds first, then blasts a column of steam up to **8 blocks** high for about **6 seconds**. Anything standing in it gets scalded and launched into the air.
+
+- Goggles on a vent show a countdown to the next eruption.
+- A Comparator next to it gives a signal that rises as an eruption gets close.
+- A **Geyser Cap** stops the eruptions for good.
+
+Everything is configurable under `[geyser_vent]` in the config, and eruptions can be turned off with `eruptions = false`.
 
 ## Using It
 

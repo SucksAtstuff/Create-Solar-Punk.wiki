@@ -2,7 +2,7 @@
 
 The Particle Accelerator is a ring of glass pipes, powered by rotation, that smashes items together into rarer materials. Two beams race around the ring in opposite directions, speed up as the recipe goes on, and collide in the Input when it finishes.
 
-It's the main source of **Tritium Capsules** for the [[Fusion Reactor]], and bigger rings unlock Diamonds, Echo Shards and Netherite Scrap.
+It's the main source of **Tritium Capsules** for the [[Fusion Reactor]], and bigger rings unlock Diamonds, Echo Shards and Netherite Scrap. Smaller rings make Slime Balls, Beryllium Dust and Glowstone Dust.
 
 ## Parts
 
@@ -15,6 +15,8 @@ It's the main source of **Tritium Capsules** for the [[Fusion Reactor]], and big
 3. Press
 4. Deploy an Electron Tube
 
+![Electromagnet Coil sequenced assembly](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/electromagnet_coil.png)
+
 ### Superconducting Coil
 
 **Sequenced assembly**, starting from an Electromagnet Coil, repeated 4 times:
@@ -26,25 +28,19 @@ It's the main source of **Tritium Capsules** for the [[Fusion Reactor]], and big
 
 It succeeds 90% of the time. A failed one gives back an Electromagnet Coil, a Beryllium Nugget or a Lithium Nugget.
 
+![Superconducting Coil sequenced assembly](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/superconducting_coil.png)
+
 ### Particle Accelerator Pipe
 
 **Mechanical Crafting**, makes 8:
 
-| Row | Items |
-|-----|-------|
-| Top | Block of Industrial Iron, Glass Pane, Block of Industrial Iron |
-| Middle | Glass Pane, Electromagnet Coil, Glass Pane |
-| Bottom | Block of Industrial Iron, Glass Pane, Block of Industrial Iron |
+![Particle Accelerator Pipe recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/particle_accelerator_pipe.png)
 
 ### Particle Accelerator Input
 
 **Mechanical Crafting:**
 
-| Row | Items |
-|-----|-------|
-| Top | Superconducting Coil, Precision Mechanism, Superconducting Coil |
-| Middle | Brass Funnel, Particle Accelerator Pipe, Brass Casing |
-| Bottom | Superconducting Coil, Shaft, Superconducting Coil |
+![Particle Accelerator Input recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/particle_accelerator_input.png)
 
 ## Building the Ring
 
@@ -77,10 +73,15 @@ Connect rotation to the **bottom** of the Input. Each recipe has a **minimum spe
 | Result | Ingredients | Min. diameter | Min. speed | Time at min. speed | Stress at min. size and speed |
 |--------|-------------|---------------|------------|--------------------|-------------------------------|
 | Leather | 16 Rotten Flesh | 5 | 64 RPM | 10 s | 4,096 SU |
+| Slime Ball | 16 [[Biomass]] | 5 | 64 RPM | 10 s | 4,096 SU |
+| Beryllium Dust | 8 Lithium Dust | 9 | 128 RPM | 20 s | 16,384 SU |
+| 2 Glowstone Dust | 4 Redstone, 1 Lithium Dust | 9 | 128 RPM | 20 s | 16,384 SU |
 | Tritium Capsule | 32 Lithium Dust, 4 Beryllium Ingots, 1 Empty Fuel Capsule | 9 | 128 RPM | 30 s | 16,384 SU |
 | Diamond | 64 [[Biochar]] | 15 | 128 RPM | 40 s | 24,576 SU |
 | Echo Shard | 8 Sculk, 4 Amethyst Shards | 15 | 128 RPM | 40 s | 24,576 SU |
 | Netherite Scrap | 16 Gold Ingots, 16 Netherrack, 4 Nether Quartz | 21 | 192 RPM | 60 s | 32,768 SU |
+
+![Beryllium Dust in the Particle Accelerator](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/beryllium_dust_particle_accel.png) ![Tritium Capsule in the Particle Accelerator](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/tritium_capsule.png)
 
 Empty Fuel Capsules: Iron Sheet, Glass Pane, Iron Sheet in a column makes 4. The [[Fusion Reactor]] gives them back after burning a Tritium Capsule.
 

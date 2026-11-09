@@ -6,17 +6,15 @@ The Crystallizer cools **Molten Salt** with **Water** and turns it back into **S
 
 ## Crafting
 
-| Row | Items |
-|-----|-------|
-| Top | Brass Sheet, Glass Pane, Brass Sheet |
-| Middle | Brass Casing, Fluid Tank, Brass Casing |
-| Bottom | Brass Sheet, Glass Pane, Brass Sheet |
+![Crystallizer recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/crystallizer.png)
 
 ## Recipe
 
 | Fluid in | Fluid in | Result | Leftover | Time |
 |----------|----------|--------|----------|------|
 | 100 mB Molten Salt | 50 mB Water | 4 Salt | 25 mB Steam | 5 seconds |
+
+![Crystallizer recipe in JEI](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/salt_crystallizer.png)
 
 ## Using It
 

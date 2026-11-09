@@ -4,7 +4,7 @@ The Kinetic Battery stores **rotational force** while your network is spinning, 
 
 ## Crafting
 
-8 Andesite Alloy around a Flywheel.
+![Kinetic Battery recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/kinetic_battery.png)
 
 ## How It Works
 

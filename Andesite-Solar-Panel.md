@@ -4,11 +4,7 @@ The Andesite Solar Panel turns sunlight into **rotational force (SU)**. It's che
 
 ## Crafting
 
-| Row | Items |
-|-----|-------|
-| Top | Glass Pane, Glass Pane, Glass Pane |
-| Middle | Iron Sheet, Andesite Alloy, Iron Sheet |
-| Bottom | Andesite Alloy, Shaft, Andesite Alloy |
+![Andesite Solar Panel recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/andesite_solar_panel.png)
 
 ## Output
 
@@ -23,6 +19,12 @@ The Andesite Solar Panel turns sunlight into **rotational force (SU)**. It's che
 - The panel needs an **open sky** above it. Anything that blocks the sky stops it.
 - With [[Serene Seasons|Compatibility]], output goes up in summer and down in winter.
 - In space with [[Create: Cosmonautics|Compatibility]], the panel follows the real sun.
+
+## Agrivoltaics
+
+Raise the panel over your crops and the plants cool it, so it gives **10% more stress capacity (SU)**. Its speed stays the same. It looks straight down through air for up to **4 blocks**, and the first block it hits has to be a plant: a crop, flower, sapling and so on. Ground blocks like Grass, Moss and Nylium don't count. Light passes through the panel, so the crops underneath still grow at normal speed.
+
+Goggles show "Cooled by plants below" while the bonus is on. Configure it under `generators.agrivoltaics` (`bonus` and `range`).
 
 ## Rotation Direction
 

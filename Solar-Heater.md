@@ -4,11 +4,7 @@ The Solar Heater focuses sunlight to **melt items into fluids** and to **evapora
 
 ## Crafting
 
-| Row | Items |
-|-----|-------|
-| Top | Glass Pane, Glass Pane, Glass Pane |
-| Middle | Copper Sheet, (empty), Copper Sheet |
-| Bottom | Andesite Alloy, Andesite Alloy, Andesite Alloy |
+![Solar Heater recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/solar_heater.png)
 
 ## When It Works
 
@@ -35,6 +31,8 @@ Modpacks and datapacks can add their own melting recipes (`solarpunk:solar_heati
 ## Evaporation
 
 Pipe **Water** in, and the heater turns every **250 mB of Water into 1 Salt** every 10 seconds. Salt collects in the output slot (up to 64). Take it out by hand, or with a hopper or funnel.
+
+![Water evaporating into Salt in the Solar Heater](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/salt_solarheater.png)
 
 Melting and evaporation run at the same time, so one heater can do both.
 

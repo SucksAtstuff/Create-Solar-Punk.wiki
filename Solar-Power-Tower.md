@@ -8,11 +8,7 @@ The Solar Power Tower is a large multiblock that collects sunlight reflected by 
 
 Made in a **Mechanical Crafter**, and gives **2 blocks** per craft:
 
-| Row | Items |
-|-----|-------|
-| Top | Block of Quartz, Iron Sheet, Block of Quartz |
-| Middle | Iron Sheet, Precision Mechanism, Iron Sheet |
-| Bottom | Block of Quartz, Iron Sheet, Block of Quartz |
+![Solar Power Tower recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/solar_power_tower.png)
 
 ## Building the Tower
 
@@ -43,6 +39,8 @@ Right-click the tower with a **Wrench** to switch between the two modes. Switchi
 |------|-------|------------|
 | Molten Salt | Molten Salt | [[Heat Battery]] banks under Create boilers |
 | Steam | Steam | [[Steam Turbine]]s |
+
+![Molten Salt mode](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/molten_salt_solarpowertower.png) ![Steam mode](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/steam.png)
 
 ## Solar Mirrors
 

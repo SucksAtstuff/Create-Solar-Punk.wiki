@@ -6,11 +6,7 @@ The Biofuel Engine burns **Biofuel** from a [[Fermentation Vat]] for steady **ro
 
 Made in a **Mechanical Crafter**:
 
-| Row | Items |
-|-----|-------|
-| Top | Brass Sheet, Brass Casing, Brass Sheet |
-| Middle | Shaft, Flywheel, Shaft |
-| Bottom | Brass Sheet, Brass Casing, Brass Sheet |
+![Biofuel Engine recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/biofuel_engine.png)
 
 ## Output
 

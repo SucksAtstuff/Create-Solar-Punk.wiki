@@ -4,11 +4,7 @@ The Fermentation Vat is a multiblock tank that ferments [[Biomass]] and Water in
 
 ## Crafting
 
-| Row | Items |
-|-----|-------|
-| Top | Andesite Alloy, Block of Industrial Iron, Andesite Alloy |
-| Middle | Block of Industrial Iron, (empty), Block of Industrial Iron |
-| Bottom | Andesite Alloy, Block of Industrial Iron, Andesite Alloy |
+![Fermentation Vat recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/fermentation_vat.png)
 
 ## Building It
 
@@ -19,6 +15,8 @@ Vat blocks join up like Create's Fluid Tanks: place them in a square and stack t
 ## How It Works
 
 Pipe in **Water** and insert **Biomass** or **Biomass Pellets** (hopper, funnel or by hand). Pipe **Biofuel** out of any side.
+
+![Biomass and Water into Biofuel](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/biofuel.png)
 
 Each batch takes **20 seconds** and uses **1 Biomass per block of footprint** (4 for a 2×2, 9 for a 3×3). The Water used and Biofuel made per batch depend on both width and height:
 
@@ -38,6 +36,20 @@ The same amount of Water goes in as Biofuel comes out.
 Tall vats are far better than short ones, and they don't cost any extra Biomass.
 
 Each vat block holds **8,000 mB** of Water and 8,000 mB of Biofuel.
+
+## Rich Fertilizer
+
+Put mob and farm waste in the vat instead of Biomass, and it brews **Rich Fertilizer** for the [[Kinetic Sprinkler]]:
+
+- Rotten Flesh
+- Spider Eye
+- Poisonous Potato
+- Bone
+- Pufferfish
+
+It works the same way as Biofuel, with Water. The vat holds one fluid at a time, so empty out the Biofuel before switching to Rich Fertilizer (or the other way around). Datapacks can add items with the `#solarpunk:fermentation_waste` tag.
+
+![Waste and Water into Rich Fertilizer](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/rich_fertilizer.png)
 
 ## Info
 

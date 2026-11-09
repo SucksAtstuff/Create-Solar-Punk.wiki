@@ -4,11 +4,7 @@ The Biofilter uses **rotational force** to scrub pollution out of the chunks aro
 
 ## Crafting
 
-| Row | Items |
-|-----|-------|
-| Top | Gravel, Moss Block, Gravel |
-| Middle | Moss Block, Brass Casing, Moss Block |
-| Bottom | Gravel, Shaft, Gravel |
+![Biofilter recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/biofilter.png)
 
 ## Using It
 
@@ -23,6 +19,10 @@ The faster it spins, the faster it cleans, and the more stress it uses:
 | 256 RPM | 160 | 65,536 SU |
 
 Several Biofilters stack: each one cleans on its own.
+
+## Carbon Dust
+
+The Biofilter collects **Carbon Dust** from the pollution it removes. Take it out by hand or with a funnel, and compact 4 of it into [[Biochar]] in a Mechanical Press over a Basin. It also mixes with Salt into Gunpowder.
 
 ## Info
 

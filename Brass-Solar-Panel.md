@@ -1,16 +1,12 @@
 # Brass Solar Panel
 
-The Brass Solar Panel is the mod's only electric block. It turns sunlight into **Forge Energy (FE)** for mods that use it. It doesn't make rotational force; for that, use the [[Andesite Solar Panel]].
+The Brass Solar Panel turns sunlight into **Forge Energy (FE)** for mods that use it, and for the mod's own [[Streetlamp|Lights]] and [[Grow Lamp]]. For smaller amounts built into windows and roofs, see [[Solar Glass and Shingles]]. It doesn't make rotational force; for that, use the [[Andesite Solar Panel]].
 
 ## Crafting
 
 Made in a **Mechanical Crafter**:
 
-| Row | Items |
-|-----|-------|
-| Top | Glass Pane, Glass Pane, Glass Pane |
-| Middle | Photovoltaic Cell, Brass Casing, Photovoltaic Cell |
-| Bottom | Electron Tube, Brass Sheet, Electron Tube |
+![Brass Solar Panel recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/brass_solar_panel.png)
 
 ### Photovoltaic Cell
 
@@ -19,6 +15,8 @@ Made by **sequenced assembly**, starting from a Glass Pane:
 1. Deploy Polished Rose Quartz
 2. Deploy a Copper Sheet
 3. Press
+
+![Photovoltaic Cell sequenced assembly](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/photovoltaic_cell.png)
 
 ## Output
 
@@ -32,6 +30,13 @@ Made by **sequenced assembly**, starting from a Glass Pane:
 - Needs an **open sky** above it.
 - Stores up to **100,000 FE** inside.
 - Pushes power into any touching block that accepts FE, up to 80 FE/t per side. Cables and machines can also pull from it.
+- Put a [[Wire Connector|Wires]] on it to send its power somewhere else over wires.
 - Follows the seasons with Serene Seasons and the real sun in space, the same as the Andesite panel (see [[Compatibility]]).
 
 The panel hums softly while it's generating.
+
+## Agrivoltaics
+
+Raise the panel over your crops and the plants cool it, so it makes **10% more FE**. It looks straight down through air for up to **4 blocks**, and the first block it hits has to be a plant: a crop, flower, sapling and so on. Ground blocks like Grass, Moss and Nylium don't count. Light passes through the panel, so the crops underneath still grow at normal speed.
+
+Goggles show "Cooled by plants below" while the bonus is on. Configure it under `generators.agrivoltaics` (`bonus` and `range`).

@@ -69,13 +69,18 @@ Hot biomes (desert, savanna, badlands, jungle) barely change, since Serene Seaso
 
 Config (under `generators.serene_seasons`): `enabled`, `summer_multiplier`, `winter_multiplier`.
 
+Crops under greenhouse glass and Solar Glass grow in **every season** (see [[Greenhouse]]).
+
 ## Create: Diesel Generators
 
 With [[Global Warming]] on, the Diesel, Large Diesel and Huge Diesel Engines pollute.
 
 ## Create: Aeronautics
 
-With [[Global Warming]] on, Portable Engines pollute, including on moving airships, where they pollute the real chunks under the ship.
+- Solar blocks on contraptions follow the **real sun angle**: tilt the contraption toward the sun for full output, or away from it for less (down to the dawn output, never zero while the sun is up), so sun-tracking solar arrays work. [[Solar Shingles|Solar Glass and Shingles]] also make more on a roof sloping toward the sun. Turn both off with `generators.sun_angle` in the config. The [[Sun Offset|Display Links]] readout helps line them up.
+- They're shaded by the world around them, so flying one indoors or underground stops it working.
+- Contraptions cast shade: parking one over solar blocks, on the ground or on another contraption, blocks their sunlight.
+- With [[Global Warming]] on, Portable Engines pollute, including on moving airships, where they pollute the real chunks under the ship.
 
 ## Materials From Other Mods
 

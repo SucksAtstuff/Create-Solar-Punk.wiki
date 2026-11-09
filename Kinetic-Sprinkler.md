@@ -4,11 +4,7 @@ The Kinetic Sprinkler waters farmland and speeds up crops below it. With Water i
 
 ## Crafting
 
-| Row | Items |
-|-----|-------|
-| Top | Copper Ingot, (empty), Copper Ingot |
-| Middle | Copper Ingot, Andesite Alloy, Copper Ingot |
-| Bottom | (empty), Shaft, (empty) |
+![Kinetic Sprinkler recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/kinetic_sprinkler.png)
 
 ## Using It
 
@@ -20,6 +16,10 @@ Once a second, it uses **100 mB** of fluid and goes over a **5×5 area** centere
 - **Crops, saplings and other plants that take bone meal:**
   - with **Water**, they get an extra random growth tick, like a free chance to grow;
   - with **Fertilizer**, they get bone meal, so they grow every second.
+
+### Rich Fertilizer
+
+**Rich Fertilizer** (brewed in a [[Fermentation Vat]]) works like Fertilizer, but reaches **one block further** (a 7×7 area) and lasts **twice as long** (50 mB per second).
 
 | Stat | Value |
 |------|-------|

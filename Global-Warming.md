@@ -68,7 +68,18 @@ Once a chunk reaches **10,000 pollution**:
 Pollution goes down on its own by **1 per second** in every chunk. To speed it up:
 
 - **Trees:** every leaf block near the surface absorbs a little pollution each minute. Trees slow pollution down until they die off themselves.
-- **[[Biofilter]]:** removes pollution from every chunk around it while it's powered.
+- **[[Trellis|Building Blocks]] with vines:** absorb pollution like leaves do.
+- **[[Moss Stairs and Slabs|Building Blocks]]:** a green roof absorbs pollution like leaves do.
+- **[[Biofilter]]:** removes pollution from every chunk around it while it's powered, and collects Carbon Dust while it does.
+
+## Greenhouses
+
+A sealed [[Greenhouse]] is safe from decay: nothing inside dies, even in a polluted chunk. When the chunk turns into the dead biome, the inside keeps its original biome, so grass and leaves in there stay green.
+
+## Using the Wasteland
+
+- **Ash Blocks** drop Ash, which crafts back into Ash Blocks and polished Ash [[Building Blocks]].
+- **Ruined Dirt** can be packed into Ruined [[Rammed Earth|Building Blocks]].
 
 When a chunk drops back **below 10,000**, its biome comes back and the dead blocks slowly heal one step at a time (Ash → Ruined Dirt → Dead Grass Block → Grass Block, and dead plants back to grass), until the pollution reaches zero.
 
@@ -89,7 +100,8 @@ Everything is under `[global_warming]` in `solarpunk-common.toml`:
 | `pollution_blacklist` | `create_new_age:generator_coil` | Blocks that never pollute |
 | `pollution_radius_blocks` | `64` | How far each source's pollution reaches |
 | `pollution_decay_rate_per_second` | `1` | How fast pollution fades on its own |
-| `leaf_absorption_per_interval` | `1` | Pollution each leaf block absorbs per interval |
+| `leaf_absorption_per_interval` | `1` | Pollution each leaf block (and Moss Stairs or Slab) absorbs per interval |
+| `trellis_absorption_per_interval` | `1` | Pollution each Trellis with vines absorbs per interval |
 | `biofilter_absorption_per_rpm` | `0.625` | Biofilter cleaning per second, per RPM |
 | `biofilter_radius_blocks` | `32` | How far a Biofilter reaches |
 | `biome_decay_threshold` | `10000` | Pollution at which a chunk starts dying |

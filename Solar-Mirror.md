@@ -10,6 +10,8 @@ Made by **sequenced assembly**, starting from an Iron Sheet:
 2. Deploy a Cogwheel
 3. Press
 
+![Solar Mirror sequenced assembly](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/solar_mirror.png)
+
 ## Placing
 
 - Mirrors go **on the ground**: place them on the top of a block.

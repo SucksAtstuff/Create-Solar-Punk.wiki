@@ -25,6 +25,8 @@ A [[Crystallizer]] turns Molten Salt and Water back into Salt much faster than e
 | 9 Salt | 1 Salt Block |
 | 1 Salt Block | 9 Salt |
 
+![Block of Salt recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/salt_block.png)
+
 ## Uses
 
 | Use | Where |

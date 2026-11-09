@@ -13,6 +13,8 @@ Use Create's **Crushing Wheels** or a **Millstone**:
 | Saplings (any) | 1 Biomass | 50% chance of 1 Biomass |
 | Seeds (any) | 75% chance of 1 Biomass | - |
 
+![Crushing into Biomass](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/biomass_crushing.png) ![Crushing into Biomass](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/biomass_crushing_2.png) ![Milling into Biomass](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/biomass_milling.png)
+
 Leaves through Crushing Wheels are the best source. A tree farm feeding crushers can keep a whole biofuel setup going.
 
 ## Biomass Pellets

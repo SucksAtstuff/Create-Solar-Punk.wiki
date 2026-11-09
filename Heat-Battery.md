@@ -4,11 +4,7 @@ The Heat Battery turns **Molten Salt** into stored heat and uses it to heat a **
 
 ## Crafting
 
-| Row | Items |
-|-----|-------|
-| Top | Deepslate Bricks ×3 |
-| Middle | Brass Sheet, Salt Block, Brass Sheet |
-| Bottom | Deepslate Bricks ×3 |
+![Heat Battery recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/heat_battery.png)
 
 ## Setup
 

@@ -7,6 +7,13 @@
 - [[Andesite Solar Panel]]
 - [[Kinetic Battery]]
 - [[Brass Solar Panel]]
+- [[Solar Glass and Shingles]]
+
+**Electricity**
+- [[Wires]]
+- [[Lights]]
+- [[Grow Lamp]]
+- [[Solar Plant Bed]]
 
 **Solar Heat**
 - [[Salt]]
@@ -27,6 +34,7 @@
 - [[Biofuel Engine]]
 - [[Biochar]]
 - [[Kinetic Sprinkler]]
+- [[Greenhouse]]
 
 **Geothermal**
 - [[Geyser Cap]]
@@ -39,6 +47,9 @@
 **Global Warming**
 - [[Global Warming]]
 - [[Biofilter]]
+
+**Building**
+- [[Building Blocks]]
 
 **More**
 - [[Achievements]]

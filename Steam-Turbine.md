@@ -16,6 +16,12 @@ Steam can come from a [[Firebox Boiler]], a [[Solar Power Tower]] in Steam mode,
 | **Andesite Turbine Blade** | Mechanical Crafting: 6 Andesite Casing (4 in the top row, 2 under the first two) makes 2 blades |
 | **Brass Turbine Blade** | Same shape, with Brass Casing |
 
+![Turbine Casing](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/turbine_casing.png) ![Turbine Casing Glass](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/turbine_glass_casing.png)
+
+![Turbine Rotor recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/turbine_rotor.png)
+
+![Andesite Turbine Blade recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/andesite_turbine_blade.png) ![Brass Turbine Blade recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/brass_turbine_blade.png)
+
 ## Building It
 
 The turbine is a 7×7 tube of Casing built in layers, with a column of Turbine Rotors down the middle. From the bottom up:

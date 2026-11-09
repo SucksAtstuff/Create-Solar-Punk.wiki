@@ -4,11 +4,7 @@ The Biomass Gasifier burns [[Biomass]] for **rotational force** and leaves [[Bio
 
 ## Crafting
 
-| Row | Items |
-|-----|-------|
-| Top | Andesite Alloy, Andesite Casing, Andesite Alloy |
-| Middle | Andesite Casing, Shaft, Andesite Casing |
-| Bottom | Andesite Alloy, Andesite Casing, Andesite Alloy |
+![Biomass Gasifier recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/biomass_gasifier.png)
 
 ## Using It
 
