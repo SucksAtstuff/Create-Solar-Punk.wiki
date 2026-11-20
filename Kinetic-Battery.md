@@ -12,12 +12,13 @@ The battery has two modes, and **redstone decides which one it's in**:
 
 | Redstone | What it does |
 |----------|--------------|
-| No signal | **Charges** while it's connected to a spinning shaft. Charging doesn't use any of the network's stress. |
+| No signal | **Charges** while it's connected to a spinning shaft. Charging puts **stress** on the network: the same SU it gives back when discharging, so it can't make free power. |
 | Signal | **Discharges**: becomes a generator running at 16 RPM with 256 SU, until it's empty. |
 
 | Stat | Value |
 |------|-------|
-| Charge time (empty to full) | 60 seconds |
+| Charge time (empty to full) | 2 minutes at 16 RPM; faster networks charge it faster (1 minute at 32 RPM) |
+| Stress while charging | 16 SU per RPM of the network (256 SU at 16 RPM) |
 | Run time (full to empty) | 2 minutes |
 | Output while discharging | 16 RPM, 256 SU |
 

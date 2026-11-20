@@ -17,6 +17,8 @@ Use Create's **Crushing Wheels** or a **Millstone**:
 
 Leaves through Crushing Wheels are the best source. A tree farm feeding crushers can keep a whole biofuel setup going.
 
+A [[Bioreactor]] grows Biomass from Water and sunlight instead, with no farm: slower, but nothing to harvest.
+
 ## Biomass Pellets
 
 Press **2 Biomass** into **1 Biomass Pellet** with a Mechanical Press over a Basin.

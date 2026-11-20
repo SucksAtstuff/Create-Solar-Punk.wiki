@@ -57,6 +57,29 @@ Connectors don't store anything. Goggles show how many wires a connector has and
 
 Power only gets through connectors in **loaded chunks**.
 
+## Wire Switch and Redstone Wire Relay
+
+A **Wire Switch** is a knife switch with two wire posts. Use it to cut power to a street of lights, a greenhouse or a whole wing of your base.
+
+![Streetlamps on a wire with a closed Wire Switch](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/wire_switch_on.png)
+
+![The same Streetlamps with the Wire Switch open](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/wire_switch_off.png)
+
+| Item | Recipe |
+|------|--------|
+| Wire Switch | Andesite Casing, Lever and 2 Wire Connectors, shapeless |
+| Redstone Wire Relay | Wire Switch and an Electron Tube, shapeless |
+
+![Wire Switch recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/wire_switch.png) ![Redstone Wire Relay recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/redstone_wire_relay.png)
+
+- Place it on any face of a block, like a Lever.
+- String wires to each **post**: the spool picks the post nearest where you click.
+- While it's **closed**, power passes from the wires on one post to the wires on the other. Right-click to flip it **open** and the network splits in two.
+
+The **Redstone Wire Relay** is a Wire Switch thrown by redstone: it's closed while powered. Hit it with a Wrench to invert it, so it's open while powered. Pair it with a Daylight Sensor or a solar panel's Comparator signal.
+
+A Comparator reads 15 from either one while it's closed.
+
 ## Removing Wires
 
 - **Shears** on a connector cut every wire on it and drop the wires.

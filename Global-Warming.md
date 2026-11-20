@@ -71,6 +71,7 @@ Pollution goes down on its own by **1 per second** in every chunk. To speed it u
 - **[[Trellis|Building Blocks]] with vines:** absorb pollution like leaves do.
 - **[[Moss Stairs and Slabs|Building Blocks]]:** a green roof absorbs pollution like leaves do.
 - **[[Biofilter]]:** removes pollution from every chunk around it while it's powered, and collects Carbon Dust while it does.
+- **[[Bioreactor]]:** cleans pollution out of its own chunk while its algae are in the sun.
 
 ## Greenhouses
 

@@ -4,7 +4,7 @@ None of these mods are required. Each feature turns on by itself when the other 
 
 ## JEI
 
-Adds recipe pages for the [[Solar Heater]], [[Fermentation Vat]], [[Solar Power Tower]], [[Crystallizer]] and [[Particle Accelerator]]. Create's own recipe types (crushing, mixing, sequenced assembly and so on) show Solarpunk's recipes as usual.
+Adds recipe pages for the [[Solar Heater]], [[Fermentation Vat]], [[Bioreactor]], [[Solar Power Tower]], [[Crystallizer]], [[Particle Accelerator]], [[Electrolyzer]] and [[Fuel Cell]]. Create's own recipe types (crushing, mixing, sequenced assembly and so on) show Solarpunk's recipes as usual.
 
 ## Create: Cosmonautics (Solar Power in Space)
 
@@ -52,6 +52,12 @@ New Age's Generator Coil is also excluded from [[Global Warming]] pollution.
 
 - The [[Steam Turbine]] can burn Northstar's **Liquid Hydrogen** instead of Steam, at the same rate. Pipe it in the same way; let the tank run dry before switching between the two.
 - Northstar's Salt works in Solarpunk recipes, and Solarpunk's Salt works in Northstar's.
+- [[Fuel Cell]]s burn Northstar's Liquid Hydrogen as well as Solarpunk Hydrogen.
+- Turn on `northstar_hydrogen` under `machines.electrolyzer` and the [[Electrolyzer]] makes Liquid Hydrogen instead, for Northstar's rockets or the Steam Turbine.
+
+## Create: CROWNS
+
+The [[Steam Turbine]] burns steam from CROWNS boilers and reactors: pipe it straight in. It only takes steam that's at least 90% boiled (wetter steam is refused; `crowns_min_vapor_quality` under `generators.steam_turbine`). It works one way only: CROWNS machines don't take Solarpunk Steam.
 
 ## Create: Food
 

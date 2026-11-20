@@ -25,6 +25,7 @@ Create: Solarpunk has its own advancement tab. It guides you from your first pie
 | **Going Green** | Collect [[Biomass]] |
 | **Glasshouse Gardener** | Seal a [[Greenhouse]] |
 | **Burning Clean** | Start a [[Biomass Gasifier]] |
+| **Pond Scum** | Grow Biomass in a [[Bioreactor]] |
 | **The Brewer** | Make Biofuel in a [[Fermentation Vat]] |
 | **Engines of Tomorrow** | Run a [[Biofuel Engine]] on Biofuel |
 

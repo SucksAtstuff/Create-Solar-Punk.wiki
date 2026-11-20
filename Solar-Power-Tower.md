@@ -79,21 +79,21 @@ Output depends on the footprint, how close the tower is to its max height, and m
 
 ```
 base = width² × (height / max height)^1.5 × mirror efficiency
-Molten Salt = base × 2       Steam = base × 7/3      (mB per tick)
+Molten Salt = base × 2       Steam = base × 14/3     (mB per tick)
 ```
 
-**Water use:** every mB of Molten Salt or Steam costs **width² mB of Water**, so a 3×3 tower uses 9 mB of Water per mB it makes.
+**Water use:** every mB of Molten Salt costs **width² mB of Water**, and every mB of Steam half that (boiling brine leaves far more steam than salt). A 3×3 tower uses 9 mB of Water per mB of Molten Salt, or 4.5 per mB of Steam.
 
 | Tower | Molten Salt | Steam | Water used (Salt / Steam mode) |
 |-------|-------------|-------|--------------------------------|
-| 3×3, 3 tall | 1.0 mB/t | 1.2 mB/t | 9 / 11 mB/t |
-| 3×3, 10 tall | 6.4 mB/t | 7.4 mB/t | 57 / 67 mB/t |
-| 3×3, 20 tall | **18 mB/t** | **21 mB/t** | 162 / 189 mB/t |
+| 3×3, 3 tall | 1.0 mB/t | 2.4 mB/t | 9 / 11 mB/t |
+| 3×3, 10 tall | 6.4 mB/t | 14.8 mB/t | 57 / 67 mB/t |
+| 3×3, 20 tall | **18 mB/t** | **42 mB/t** | 162 / 189 mB/t |
 
 (All with 100% mirror efficiency in clear daylight.)
 
 A max-size tower:
-- in **Steam mode**, runs one full-size [[Steam Turbine]] exactly.
+- in **Steam mode**, runs one full-size [[Steam Turbine]] day and night, as long as you have tank space to store the extra Steam made by day.
 - in **Molten Salt mode**, keeps 9 [[Heat Battery]]s (one full-size boiler) Superheated through the night, as long as you have tank space to store the extra made by day.
 
 Plan your water supply early: a max-size tower drinks a lot of it.

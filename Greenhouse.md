@@ -68,6 +68,8 @@ The panels are frosted: you can't see through them, but they still let light in.
 
 The controller works with [[Display Links]]: **Greenhouse Status**, **Greenhouse Plant Count** and **Greenhouse Growth Speed**.
 
+A Comparator on the controller reads 0 while it isn't sealed, otherwise stronger the faster plants grow (10 by default, 15 with bees inside).
+
 ## Config
 
 Under `machines.greenhouse_controller`: `scan_interval_ticks`, `max_volume`, `growth_boost` and `pollination_bonus`.

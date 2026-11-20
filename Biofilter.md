@@ -27,6 +27,8 @@ The Biofilter collects **Carbon Dust** from the pollution it removes. Take it ou
 ## Info
 
 - Goggles show the pollution level of its chunk and how fast it's cleaning.
+- A Comparator reads 0 in clean air, rising with its chunk's pollution up to 15 at the biome decay threshold.
+- As a [[Display Link|Display Links]] source it shows **Chunk Pollution** and **Pollution Level** (as a % of the decay threshold).
 - It makes a sound while running.
 
 The cleaning rate and range can be changed in the config (`biofilter_absorption_per_rpm`, `biofilter_radius_blocks`).

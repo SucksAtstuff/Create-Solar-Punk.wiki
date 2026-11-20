@@ -62,6 +62,20 @@ Dark scorched planks, like Japanese shou sugi ban. Apply [[Biochar]] to any plan
 
 It works like planks in recipes, but unlike planks, it **doesn't burn**.
 
+## Hempcrete
+
+![Hempcrete blocks, stairs, slabs and walls](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/hempcrete.png)
+
+A light, earthy block made from [[Hemp]]. Mix **2 Hemp Stalks**, **Limestone or Calcite** and **250 mB of Water** in a Mixer for 2 Hempcrete.
+
+![Hempcrete recipe](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/hempcrete.png)
+
+- **Polished Hempcrete:** 2×2 Hempcrete, makes 4.
+- **Polished Hempcrete Bricks:** 2×2 Polished Hempcrete, makes 4.
+- **Chiseled Polished Hempcrete:** 2 Polished Hempcrete Slabs stacked.
+
+Hempcrete, Polished Hempcrete and the bricks come with stairs, slabs and walls, and the Stonecutter makes all of them.
+
 ## Moss Stairs and Slab
 
 Stairs and a slab made from vanilla Moss Blocks, for green roofs. Craft them like any stairs and slab, with Moss Blocks. Break them with a hoe. With [[Global Warming]] on, they absorb pollution like leaves do.

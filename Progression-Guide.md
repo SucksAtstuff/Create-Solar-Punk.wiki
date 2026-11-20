@@ -38,6 +38,7 @@ This branch doesn't need the sun at all.
 3. For steady power, build a **[[Fermentation Vat]]** (at least 2×2 and 4 tall, ideally 3×3 and 16 tall), feed it Biomass and Water, and burn the Biofuel in **[[Biofuel Engine]]s**. A max-size vat runs 18 engines.
 4. The Gasifier leaves **[[Biochar]]**. Mix it with Water into Fertilizer and pipe it into a **[[Kinetic Sprinkler]]** for fast-growing crops, which means more Biomass.
 5. Ferment mob drops (Rotten Flesh, Bones, Spider Eyes...) in a Fermentation Vat for **Rich Fertilizer**, which makes the Sprinkler reach further and last longer.
+6. Plant **[[Hemp]]** from seeds found in grass. Its Stalks make String and Hempcrete, and its Seeds press into oil that mixes into Biofuel.
 
 ### Greenhouse
 
@@ -50,6 +51,8 @@ Build a closed room with a roof of Greenhouse Glass and put a **[[Greenhouse]] C
 1. Make **Photovoltaic Cells** by sequenced assembly. They go into a **[[Brass Solar Panel]]** (Mechanical Crafter) for lots of Forge Energy (FE), or into **[[Solar Glass and Shingles]]** for a little FE from your windows and roof.
 2. Cut metal sheets into **[[Wires]]** with a Mechanical Saw, wind them onto spools, and string them between **Wire Connectors** to carry FE wherever you need it.
 3. Spend it on **[[Streetlamps|Lights]]**, which light up your streets from dusk to dawn, and **[[Grow Lamp]]s**, which make crops grow faster, at night and underground too. A Grow Lamp inside a [[Greenhouse]] stacks with the greenhouse boost.
+4. Turn FE back into rotation with an **[[Electric Motor]]**, so your solar roof can drive Create machines anywhere your wires reach. A **Wire Switch** on the [[Wires]] page cuts power to part of the network.
+5. Keep power for the night: an **[[Electrolyzer]]** splits Water into Hydrogen and Oxygen during the day, and a **[[Fuel Cell]]** stack burns them back into FE when the sun is down.
 
 ### Solar Power Tower
 

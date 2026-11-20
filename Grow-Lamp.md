@@ -43,6 +43,8 @@ While it's on:
 
 It stacks with the [[Greenhouse]] boost, the [[Kinetic Sprinkler]] and other Grow Lamps.
 
+Hung beside or above a [[Bioreactor]], it stands in for the sun and keeps the algae growing at night.
+
 Goggles show its power use, how much it has stored and how many plants it's reaching.
 
 ## Config

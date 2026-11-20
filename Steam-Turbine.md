@@ -57,17 +57,18 @@ Every blade layer adds speed, power and Steam use.
 
 | Blade layers | Speed | Stress capacity (100% efficiency) | Steam use |
 |--------------|-------|-----------------------------------|-----------|
-| 1 | 8 RPM | 4,096 SU | 2 mB/t |
-| 5 | 24 RPM | 36,864 SU | 6 mB/t |
-| 10 | 44 RPM | 123,904 SU | 11 mB/t |
+| 1 | 16 RPM | 8,192 SU | 2 mB/t |
+| 5 | 48 RPM | 73,728 SU | 6 mB/t |
+| 7 | 64 RPM | 131,072 SU | 8 mB/t |
+| 10 | 64 RPM | 180,224 SU | 11 mB/t |
 | 15 | 64 RPM | 262,144 SU | 16 mB/t |
 | 20 (max) | 64 RPM | **344,064 SU** | 21 mB/t |
 
-Speed rises 4 RPM per layer (counting the cap) and tops out at 64 RPM.
+Speed rises 8 RPM per layer (counting the cap) and tops out at 64 RPM from 7 blade layers up.
 
 If you supply less Steam than the turbine wants, it still runs, but its SU drops to match. Goggles show this as **Steam Supply**.
 
-A full-size turbine uses exactly what one max-size [[Solar Power Tower]] makes in Steam mode.
+A full-size turbine uses half of what one max-size [[Solar Power Tower]] makes in Steam mode by day, so with tanks to store the extra, one tower runs it through the night too.
 
 ## Water
 
@@ -82,12 +83,15 @@ Connect pipes to **any Casing block**. Steam goes in, and Water comes out.
 | Steam | 16,000 mB |
 | Water | 8,000 mB |
 
-## Liquid Hydrogen
+## Other Fuels
+
+With Create: CROWNS installed, it also burns CROWNS steam (see [[Compatibility]]).
 
 With Create: Northstar Redux installed, the turbine can also burn **Liquid Hydrogen**, at the same rate as Steam. It can't hold both at once: let the tank run dry before switching fuels.
 
 ## Other Info
 
+- Steam is a gas: in a Create Fluid Tank it fills from the top down.
 - While running, the static blades hide and spinning blades are drawn instead.
 - Sneak-right-click any part with a Wrench to pick it up.
 - Advancements: "Steam Powered" for building one, and "Waterlogged" if you let it flood.

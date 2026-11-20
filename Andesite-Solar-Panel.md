@@ -34,3 +34,4 @@ The shaft comes out of the bottom. Scroll on one of the panel's sides to switch 
 
 - Pair it with a [[Kinetic Battery]] to keep machines running at night.
 - Several panels on one shaft line add their stress capacity together.
+- A Comparator reads 0 while it isn't generating, otherwise 1-15 by how directly it faces the sun. The **Sun Exposure** [[Display Link|Display Links]] shows the same as a %.

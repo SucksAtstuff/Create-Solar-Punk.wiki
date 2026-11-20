@@ -41,4 +41,6 @@ Mix in a Mechanical Mixer over a Basin (no heat needed):
 
 Pipe Fertilizer into a [[Kinetic Sprinkler]] instead of Water. Every second, it applies bone meal to every crop in range.
 
+Piped into a [[Bioreactor]], it speeds up the algae by half.
+
 Fertilizer is a normal fluid: store it in tanks and move it with pipes and pumps.

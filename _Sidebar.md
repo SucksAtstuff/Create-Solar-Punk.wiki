@@ -11,6 +11,9 @@
 
 **Electricity**
 - [[Wires]]
+- [[Electric Motor]]
+- [[Electrolyzer]]
+- [[Fuel Cell]]
 - [[Lights]]
 - [[Grow Lamp]]
 - [[Solar Plant Bed]]
@@ -31,6 +34,8 @@
 - [[Biomass]]
 - [[Biomass Gasifier]]
 - [[Fermentation Vat]]
+- [[Bioreactor]]
+- [[Hemp]]
 - [[Biofuel Engine]]
 - [[Biochar]]
 - [[Kinetic Sprinkler]]

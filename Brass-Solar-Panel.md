@@ -40,3 +40,7 @@ The panel hums softly while it's generating.
 Raise the panel over your crops and the plants cool it, so it makes **10% more FE**. It looks straight down through air for up to **4 blocks**, and the first block it hits has to be a plant: a crop, flower, sapling and so on. Ground blocks like Grass, Moss and Nylium don't count. Light passes through the panel, so the crops underneath still grow at normal speed.
 
 Goggles show "Cooled by plants below" while the bonus is on. Configure it under `generators.agrivoltaics` (`bonus` and `range`).
+
+## Comparators and Display Links
+
+A Comparator reads 0 while it isn't generating, otherwise 1-15 by how directly it faces the sun. As a [[Display Link|Display Links]] source it shows **Sun Exposure**, **Sun Angle** and **Sun Offset**.
