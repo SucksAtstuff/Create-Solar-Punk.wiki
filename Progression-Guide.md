@@ -78,7 +78,7 @@ A **[[Crystallizer]]** turns Molten Salt and Water back into Salt quickly, day o
 ### Metals
 
 1. Mine **Lithium Ore** anywhere in the Overworld between Y=-32 and Y=32, or mix Salt with Water over a superheated Blaze Burner for Lithium Dust directly.
-2. Crush Raw Lithium for Lithium Dust and a chance of **Beryllium Dust**. Smelt both into ingots.
+2. Crush Raw Lithium (or the ore) into Crushed Raw Lithium, with a chance of **Beryllium Dust**. Mill the crushed Lithium into Lithium Dust for fusion, or wash it into nuggets and smelt the rest into ingots.
 3. Mix Water with a Copper Ingot over a heated Blaze Burner for **Deuterium**. The ingot isn't used up.
 
 See [[Lithium and Beryllium]].

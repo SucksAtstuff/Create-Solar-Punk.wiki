@@ -12,21 +12,34 @@ Lithium Ore generates underground in **every Overworld biome**, in veins of up t
 
 ## Getting Lithium
 
+Lithium follows Create's ore chain: crush it first for more out of each ore.
+
 | Method | Input | Output |
 |--------|-------|--------|
 | Mining | Lithium Ore | Raw Lithium |
 | Smelting or blasting | Raw Lithium | Lithium Ingot |
-| Crushing Wheels | Raw Lithium | Lithium Dust, plus 15% chance of Beryllium Dust |
+| Crushing Wheels | Raw Lithium | **Crushed Raw Lithium**, plus 75% chance of an Experience Nugget and 15% chance of Beryllium Dust |
+| Crushing Wheels | Lithium Ore | 1-2 Crushed Raw Lithium, Experience Nugget and Beryllium Dust chances, sometimes Cobblestone |
+| Crushing Wheels | Deepslate Lithium Ore | 2-3 Crushed Raw Lithium, Experience Nugget and Beryllium Dust chances, sometimes Cobbled Deepslate |
+| Washing (Encased Fan through Water) | Crushed Raw Lithium | 9 Lithium Nuggets, plus 50% chance of Salt |
+| Smelting or blasting | Crushed Raw Lithium | Lithium Ingot |
+| Millstone or Crushing Wheels | Crushed Raw Lithium | Lithium Dust |
 | Smelting or blasting | Lithium Dust | Lithium Ingot |
 | Mixing, **superheated** | Salt + 250 mB Water | Lithium Dust, plus 5% chance of Beryllium Dust (30 seconds) |
 
-![Crushing Raw Lithium](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/lithium_beryllium_dust_crush.png) ![Mixing Salt and Water into Lithium Dust](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/lithium_beryllium_dust_mixing.png)
+Crushing the ore gives more Lithium than mining it with a pickaxe. Washing turns each Crushed Raw Lithium into an ingot's worth of nuggets plus a chance of Salt. Mill it instead when you need **Lithium Dust** for the [[Fusion Reactor]] and Tritium Capsules.
+
+![Crushing Raw Lithium](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/crushing_raw_lithium_ore.png) ![Crushing Lithium Ore](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/crushing_lithium_ore.png) ![Crushing Deepslate Lithium Ore](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/crushing_deepslate_lithium_ore.png)
+
+![Washing Crushed Raw Lithium](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/washing_crushed_lithium.png) ![Milling Crushed Raw Lithium into Lithium Dust](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/milling_crushed_lithium.png) ![Crushing Crushed Raw Lithium into Lithium Dust](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/crushing_crushed_lithium.png)
+
+![Mixing Salt and Water into Lithium Dust](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/lithium_beryllium_dust_mixing.png)
 
 Once you have a steady supply of [[Salt]], the mixing recipe lets you skip mining entirely.
 
 ## Getting Beryllium
 
-There's no Beryllium ore. Every Beryllium Dust is a bonus from crushing Raw Lithium or from the Salt mixing recipe above. Smelt or blast the dust into Beryllium Ingots.
+There's no Beryllium ore. Every Beryllium Dust is a bonus from crushing Raw Lithium or Lithium Ore, or from the Salt mixing recipe above. Smelt or blast the dust into Beryllium Ingots.
 
 ## Storage
 
