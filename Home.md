@@ -1,8 +1,8 @@
 # Create: Solarpunk
 
-A NeoForge mod for Minecraft 1.21.1 that adds renewable power to the Create ecosystem: solar panels, solar heat and thermal storage, steam turbines, biofuel, geothermal power, nuclear fusion, a Particle Accelerator, wires for carrying power, greenhouses, solarpunk building blocks, and an optional global warming system.
+A NeoForge mod for Minecraft 1.21.1 that adds renewable power to the Create ecosystem: solar panels, solar heat and thermal storage, steam turbines, biofuel and algae, hydrogen storage, geothermal power, nuclear fusion, a Particle Accelerator, wires for carrying power, greenhouses, solarpunk building blocks, and an optional global warming system.
 
-This wiki is written for **version 2.1**. If you're watching an older video or guide, some recipes will be different - JEI always shows the current ones, and every machine has a Ponder scene (hold **W** while hovering over it).
+This wiki is written for **version 2.2**. If you're watching an older video or guide, some recipes will be different - JEI always shows the current ones, and every machine has a Ponder scene (hold **W** while hovering over it).
 
 ## Requirements
 
@@ -26,6 +26,8 @@ There are several independent ways to make power. You don't need all of them - p
 **Electricity** - moving FE around and using it.
 - [[Wires]] carry FE between Wire Connectors
 - [[Streetlamps|Lights]] switch on at dusk, and [[Grow Lamp]]s grow crops at night and underground
+- An [[Electric Motor]] turns FE back into rotational force for Create machines
+- An [[Electrolyzer]] stores daytime power as Hydrogen and Oxygen, and a [[Fuel Cell]] stack burns them back into FE at night
 
 **Solar heat** - sunlight melts Salt, and the hot salt runs Create's boilers.
 1. Find or make [[Salt]]
@@ -41,7 +43,8 @@ There are several independent ways to make power. You don't need all of them - p
 **Biofuel** - power that doesn't care about the sun.
 1. Crush or mill plants into [[Biomass]]
 2. Burn it in a [[Biomass Gasifier]], or ferment it into Biofuel in a [[Fermentation Vat]] and burn that in a [[Biofuel Engine]]
-3. Use the [[Biochar]] the Gasifier leaves behind to make Fertilizer for a [[Kinetic Sprinkler]]
+3. Grow Biomass from algae and sunlight in a [[Bioreactor]], or press [[Hemp]] seeds into oil for Biofuel
+4. Use the [[Biochar]] the Gasifier leaves behind to make Fertilizer for a [[Kinetic Sprinkler]]
 
 **Farming**
 - A [[Greenhouse]] makes plants under glass grow faster
@@ -61,7 +64,7 @@ There are several independent ways to make power. You don't need all of them - p
 - [[Global Warming]] - a pollution system that's off by default. Fuel-burning machines slowly kill the land around them, and the [[Biofilter]] cleans it up
 
 **Building**
-- [[Building Blocks]] - Salt, Ash, Rammed Earth, Charred Timber, Trellises, Filigree Railings and more
+- [[Building Blocks]] - Salt, Ash, Rammed Earth, Hempcrete, Charred Timber, Trellises, Filigree Railings and more
 
 ## Guides
 
