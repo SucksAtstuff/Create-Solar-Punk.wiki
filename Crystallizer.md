@@ -36,4 +36,4 @@ Molten Salt from a [[Solar Power Tower]] gives you a lot of cheap Salt this way.
 
 ## Custom Recipes
 
-The Crystallizer uses its own recipe type (`solarpunk:crystallizing`): one or two fluids in, an item out, and an optional leftover fluid. Modpacks and datapacks can add their own recipes, and they show up in JEI.
+The Crystallizer uses its own recipe type (`solarpunk:crystallizing`): one or two fluids in, an item out, and an optional leftover fluid. Modpacks and datapacks can add their own recipes, and they show up in JEI. See [[Custom Recipes]] for KubeJS and datapack examples.

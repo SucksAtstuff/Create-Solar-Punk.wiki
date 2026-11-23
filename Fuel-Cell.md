@@ -31,6 +31,8 @@ Each End Plate has two ports, with arrows on top showing which way they go:
 - The port with the arrow pointing **in** takes **Hydrogen** or **Oxygen**.
 - The port with the arrow pointing **out** gives **Water**.
 
+Right-click an End Plate with a **Wrench** to turn it a quarter turn around the stack, so its ports can point whichever way your pipes come from.
+
 A Create pipe only carries one fluid, so pipe **Hydrogen into one End Plate and Oxygen into the other**. The stack shares them. Buckets work on either plate.
 
 **FE** comes out of any face of the End Plates or the Fuel Cells. It pushes power into blocks touching the End Plates, and a Wire Connector can go on any plate or cell.

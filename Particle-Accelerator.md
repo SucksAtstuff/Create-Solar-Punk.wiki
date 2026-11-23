@@ -85,7 +85,7 @@ Connect rotation to the **bottom** of the Input. Each recipe has a **minimum spe
 
 Empty Fuel Capsules: Iron Sheet, Glass Pane, Iron Sheet in a column makes 4. The [[Fusion Reactor]] gives them back after burning a Tritium Capsule.
 
-Modpacks and datapacks can add their own recipes (`solarpunk:particle_accelerator`). They show up in JEI.
+Modpacks and datapacks can add their own recipes (`solarpunk:particle_accelerator`, see [[Custom Recipes]]). They show up in JEI.
 
 ## Items In and Out
 

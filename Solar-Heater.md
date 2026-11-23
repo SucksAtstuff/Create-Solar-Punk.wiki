@@ -26,7 +26,7 @@ Put an item in its input slot, by right-clicking it in or with a hopper or funne
 
 The output tank holds **8,000 mB** of one fluid at a time. It won't melt an item into a different fluid than the one already in the tank, so empty it before switching from Salt to Stone.
 
-Modpacks and datapacks can add their own melting recipes (`solarpunk:solar_heating`).
+Modpacks and datapacks can add their own melting recipes (`solarpunk:solar_heating`, see [[Custom Recipes]]).
 
 ## Evaporation
 

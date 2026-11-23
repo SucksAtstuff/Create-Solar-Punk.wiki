@@ -59,4 +59,5 @@
 **More**
 - [[Achievements]]
 - [[Display Links]]
+- [[Custom Recipes]]
 - [[Compatibility]]
