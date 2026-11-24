@@ -89,6 +89,8 @@ With Create: CROWNS installed, it also burns CROWNS steam (see [[Compatibility]]
 
 With Create: Northstar Redux installed, the turbine can also burn **Liquid Hydrogen**, at the same rate as Steam. It can't hold both at once: let the tank run dry before switching fuels.
 
+Modpacks can add other fuels, each worth more or less than Steam (see [[Custom Recipes]]).
+
 ## Other Info
 
 - Steam is a gas: in a Create Fluid Tank it fills from the top down.

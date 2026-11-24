@@ -37,6 +37,7 @@ Each tank holds 4,000 mB, and it stores 10,000 FE (taking up to 400 FE/t).
 
 - **Hydrogen** and **Oxygen** together go into a [[Fuel Cell]] stack, which turns them back into FE and Water. One Electrolyzer feeds two Fuel Cells.
 - The [[Bioreactor]] also makes Oxygen, so algae can supply the Oxygen side of a fuel cell.
+- Oxygen also boosts a [[Biomass Gasifier]] or [[Biofuel Engine]] by 50%.
 - With Create: Northstar Redux, the Electrolyzer can make Northstar's **Liquid Hydrogen** instead, for its rockets or the [[Steam Turbine]] (see [[Compatibility]]).
 
 ## Config

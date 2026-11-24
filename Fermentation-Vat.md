@@ -47,7 +47,11 @@ Put mob and farm waste in the vat instead of Biomass, and it brews **Rich Fertil
 - Bone
 - Pufferfish
 
-It works the same way as Biofuel, with Water. The vat holds one fluid at a time, so empty out the Biofuel before switching to Rich Fertilizer (or the other way around). Datapacks can add items with the `#solarpunk:fermentation_waste` tag.
+It works the same way as Biofuel, with Water.
+
+**Oxygen**: composting needs air, so pipe **Oxygen** into any side and Rich Fertilizer batches run **twice as fast** (10 seconds). It uses 2 mB of Oxygen a second per block of footprint (8 for a 2×2, 18 for a 3×3). Biofuel is made without air, so the vat only takes Oxygen while it holds waste. Get Oxygen from a [[Bioreactor]], which Rich Fertilizer then speeds up in turn, or an [[Electrolyzer]]. The Oxygen tank holds 8,000 mB.
+
+The vat holds one fluid at a time, so empty out the Biofuel before switching to Rich Fertilizer (or the other way around). Datapacks can add items with the `#solarpunk:fermentation_waste` tag, or add their own fermenting recipes (see [[Custom Recipes]]).
 
 ![Waste and Water into Rich Fertilizer](https://raw.githubusercontent.com/SucksAtstuff/Create-Solar-Punk/master/docs/photos/recipes/rich_fertilizer.png)
 

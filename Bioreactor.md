@@ -39,7 +39,7 @@ While the sun is on the top, the algae make Biomass and give off Oxygen. Output 
 
 - It runs at half speed in the morning and evening and in the rain, and stops at night unless it has Grow Lamps (below).
 - Each Biomass uses up 250 mB of culture, which regrows from the Water, so keep the Water topped up.
-- Each Biomass gives off **250 mB of Oxygen**. Pump it out of the Base. If the Oxygen tank is full, the extra is vented from the top with a hiss and a puff of air, and the Bioreactor keeps going.
+- Each Biomass gives off **250 mB of Oxygen**. Pump it out of the Base for a [[Fuel Cell]] stack, or burn it in a [[Biomass Gasifier]] or [[Biofuel Engine]] for more power. If the Oxygen tank is full, the extra is vented from the top with a hiss and a puff of air, and the Bioreactor keeps going.
 - It stops when the Base's Biomass slot is full (one stack).
 
 ## Grow Lamps at Night

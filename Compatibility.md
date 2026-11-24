@@ -28,6 +28,9 @@ Goggles show the panel's real output wherever it is.
 
 Built against Cosmonautics 26.08.307. This feature reads Cosmonautics' internals, so a future Cosmonautics update could break it; if it does, deep space simply becomes always sunny.
 
+**Rockets**
+- Cosmonautics rocket thrusters burn Solarpunk **Hydrogen** as fuel and take Solarpunk **Oxygen** as oxidizer, so an [[Electrolyzer]] can fuel a rocket from sunlight.
+
 ### Other Space Mods
 
 Modpacks can make any dimension work the same way by adding its dimension type to one of these tags with a datapack:
@@ -54,6 +57,7 @@ New Age's Generator Coil is also excluded from [[Global Warming]] pollution.
 - Northstar's Salt works in Solarpunk recipes, and Solarpunk's Salt works in Northstar's.
 - [[Fuel Cell]]s burn Northstar's Liquid Hydrogen as well as Solarpunk Hydrogen.
 - Turn on `northstar_hydrogen` under `machines.electrolyzer` and the [[Electrolyzer]] makes Liquid Hydrogen instead, for Northstar's rockets or the Steam Turbine.
+- Solarpunk **Oxygen** is breathable: Northstar's Oxygen Sealer and Oxygen Filler take it, so a [[Bioreactor]] can keep a space base's air going.
 
 ## Create: CROWNS
 

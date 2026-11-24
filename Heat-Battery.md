@@ -53,6 +53,7 @@ A max-size Create boiler needs 9 Heat Batteries. That's 9 mB of Molten Salt per 
 - Goggles show the stored heat and heat level.
 - A comparator reads how much heat is stored.
 - It works as a [[Display Link|Display Links]] source (charge % and heat level).
+- Modpacks can let it store heat from other fluids (see [[Custom Recipes]]).
 
 ## Create: New Age
 
