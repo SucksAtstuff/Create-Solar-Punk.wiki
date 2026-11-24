@@ -2,12 +2,13 @@
 
 Modpacks can change what Solarpunk's machines make and burn, with KubeJS or with a plain datapack.
 
-**Recipes.** Four machines use their own recipe types, so you can add, change or remove their recipes. New recipes show up in JEI.
+**Recipes.** Four machines use their own recipe types (the Solar Heater has two), so you can add, change or remove their recipes. New recipes show up in JEI.
 
 | Recipe type | Machine |
 |-------------|---------|
 | `solarpunk:fermenting` | [[Fermentation Vat]] |
 | `solarpunk:solar_heating` | [[Solar Heater]] (melting) |
+| `solarpunk:evaporating` | [[Solar Heater]] (evaporation) |
 | `solarpunk:crystallizing` | [[Crystallizer]] |
 | `solarpunk:particle_accelerator` | [[Particle Accelerator]] |
 
@@ -20,7 +21,7 @@ Modpacks can change what Solarpunk's machines make and burn, with KubeJS or with
 | `solarpunk:engine_fuels` (fluids) | What the [[Biofuel Engine]] burns, and how long a bucket lasts | Biofuel: `ticks_per_bucket` 800 |
 | `solarpunk:heat_battery_fluids` (fluids) | What the [[Heat Battery]] stores heat from | Molten Salt: `heat_per_mb` 10 |
 
-Everything else is either a Create recipe (crushing, mixing, compacting and so on, including Biomass, Fertilizer, Deuterium and the Lithium chain), which you change the usual Create way, or is built into the machine: Solar Heater evaporation, Solar Power Tower output, the Electrolyzer, Fuel Cell and Bioreactor.
+Everything else is either a Create recipe (crushing, mixing, compacting and so on, including Biomass, Fertilizer, Deuterium and the Lithium chain), which you change the usual Create way, or is built into the machine: Solar Power Tower output, the Electrolyzer, Fuel Cell and Bioreactor.
 
 ## KubeJS
 
@@ -34,6 +35,7 @@ Every recipe is `event.recipes.solarpunk.<type>(result, input)`, then any option
 |--------|--------|-------|--------------------------|
 | `fermenting` | a fluid, per footprint block | an item or `#tag` | `.water(mB)` (1000), `.processingTime(ticks)` (400), `.aerobic(true)` (false) |
 | `solar_heating` | a fluid | an item or `#tag` | none |
+| `evaporating` | an item | a fluid | `.processingTime(ticks)` (200) |
 | `crystallizing` | an item | a fluid | `.secondInput(fluid)`, `.byproduct(fluid)`, `.processingTime(ticks)` (100) |
 | `particle_accelerator` | an item | a list of 1 to 9 items or tags with counts | `.minDiameter(n)` (5), `.minSpeed(rpm)` (64), `.stress(su)` (4096), `.processingTime(ticks)` (200) |
 
@@ -48,6 +50,10 @@ ServerEvents.recipes(event => {
 
   // Solar Heater: one item melts into a fluid
   event.recipes.solarpunk.solar_heating(Fluid.of('minecraft:lava', 250), 'minecraft:netherrack')
+
+  // Solar Heater: a fluid dries into an item in the sun (Water -> Salt by default). The
+  // amount is how much it uses for each result.
+  event.recipes.solarpunk.evaporating('minecraft:obsidian', Fluid.of('minecraft:lava', 1000)).processingTime(100)
 
   // Crystallizer: a fluid (plus an optional second one) makes an item, with an optional
   // leftover fluid. Inputs are plain fluids, not fluid tags.
@@ -117,6 +123,10 @@ The other types look like this:
 
 ```json
 { "type": "solarpunk:solar_heating", "ingredient": { "item": "minecraft:netherrack" }, "result": { "id": "minecraft:lava", "amount": 250 } }
+```
+
+```json
+{ "type": "solarpunk:evaporating", "ingredient": { "id": "minecraft:lava", "amount": 1000 }, "result": { "id": "minecraft:obsidian", "count": 1 }, "processing_time": 200 }
 ```
 
 ```json

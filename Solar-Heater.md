@@ -36,6 +36,8 @@ Pipe **Water** in, and the heater turns every **250 mB of Water into 1 Salt** ev
 
 Melting and evaporation run at the same time, so one heater can do both.
 
+Modpacks and datapacks can add their own evaporation recipes, any fluid into any item (`solarpunk:evaporating`, see [[Custom Recipes]]).
+
 ## Pipes
 
 | Side | What it does |
